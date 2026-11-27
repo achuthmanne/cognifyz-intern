@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cognifyz Technologies - Interactive Web Tasks</title>
+  <!-- Google Fonts: Poppins -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <main class="page-wrapper">
+    <!-- Main Title -->
+    <header class="page-header">
+      <h1 class="main-heading">Interactive Web Tasks using JavaScript</h1>
+      
+      <!-- Slide Step Indicator (3 Dots for 3 Cognifyz Themes) -->
+      <div class="step-indicator">
+        <span class="step-dot active-blue" id="dot0"></span>
+        <span class="step-dot" id="dot1"></span>
+        <span class="step-dot" id="dot2"></span>
+      </div>
+    </header>
+
+    <!-- Horizontal Slider Viewport -->
+    <div class="slider-viewport">
+      <div class="slider-track" id="sliderTrack">
+        
+        <!-- Slide 1: Color Changing Button Box (Blue Theme) -->
+        <div class="slide-item">
+          <section class="task-card">
+            <h2 class="task-title">1. Color Changing Button</h2>
+            <p class="task-description">
+              Click the button below to cycle its background color through the Cognifyz logo triangle colors: 
+              <strong>Blue</strong>, <strong>Orange</strong>, and <strong>Green</strong>.
+            </p>
+
+            <div class="task-action-area">
+              <button id="colorBtn" class="brand-color-btn">Click to Change Color</button>
+              <p class="color-indicator">Current Color: <span id="colorName">Cognifyz Blue</span></p>
+            </div>
+          </section>
+        </div>
+
+        <!-- Slide 2: Time-Based Greeting Alert Box (Orange Theme) -->
+        <div class="slide-item">
+          <section class="task-card">
+            <h2 class="task-title">2. Time-Based Greeting Alert</h2>
+            <p class="task-description">
+              Click the button below to display an alert box with a personalized greeting message based on your current time.
+            </p>
+
+            <div class="task-action-area">
+              <button id="greetBtn" class="greet-btn">Show Greeting Alert</button>
+              <p id="greetDisplay" class="greet-display"></p>
+            </div>
+          </section>
+        </div>
+
+        <!-- Slide 3: Basic Calculator Box (Green Theme) -->
+        <div class="slide-item">
+          <section class="task-card">
+            <h2 class="task-title">3. Basic Calculator</h2>
+            <p class="task-description">
+              Enter two numbers below and click the button to add them together using JavaScript.
+            </p>
+
+            <div class="calc-container">
+              <div class="calc-inputs-row">
+                <input type="number" id="calcNum1" class="calc-input" placeholder="First number">
+                <span class="calc-operator">+</span>
+                <input type="number" id="calcNum2" class="calc-input" placeholder="Second number">
+              </div>
+
+              <button id="addBtn" class="calc-btn">Calculate Sum</button>
+
+              <div id="calcResult" class="calc-result-display"></div>
+            </div>
+          </section>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- Separate Navigation Buttons Below with Sleek Black Next Button -->
+    <div class="nav-controls">
+      <button id="prevBtn" class="nav-control-btn prev-btn" style="display: none;">
+        <svg class="sharp-arrow" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+          <line x1="19" y1="12" x2="5" y2="12"></line>
+          <polyline points="12 5 5 12 12 19"></polyline>
+        </svg>
+        <span>Prev</span>
+      </button>
+
+      <button id="nextBtn" class="nav-control-btn next-btn">
+        <span>Next</span>
+        <svg class="sharp-arrow" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+          <line x1="5" y1="12" x2="19" y2="12"></line>
+          <polyline points="12 5 19 12 12 19"></polyline>
+        </svg>
+      </button>
+    </div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

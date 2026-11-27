@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cognifyz Technologies - Web Development Internship</title>
+  <!-- Google Fonts: Poppins -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- 1. Navigation Bar (Full Width, Flat, 3 Links) -->
+  <header class="navbar-header">
+    <nav class="navbar">
+      <!-- Left: Cognifyz Logo -->
+      <a href="#" class="nav-logo">
+        <img src="logo.png" alt="Cognifyz Technologies">
+      </a>
+
+      <!-- Right: Navigation Menu -->
+      <ul class="nav-menu" id="navMenu">
+        <li class="nav-item">
+          <a href="#" class="nav-link active">Home</a>
+        </li>
+        <li class="nav-item">
+          <a href="#" class="nav-link">About Us</a>
+        </li>
+        <li class="nav-item">
+          <a href="#" class="nav-link">Contact Us</a>
+        </li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- 2. Main Content: Image, Heading, Paragraph, and Form -->
+  <main class="main-container">
+    <div class="content-wrapper">
+      
+      <!-- Banner Image -->
+      <div class="image-box">
+        <img src="banner.jpg" alt="Cognifyz Internship Portal 2026">
+      </div>
+
+      <!-- Heading -->
+      <h1 class="main-heading">Cognifyz Web Development Internship Program</h1>
+
+      <!-- Paragraph (Full Width) -->
+      <p class="main-description">
+        Welcome to <strong>Cognifyz Technologies</strong> — Where Data Meets Intelligence. 
+        Our internship program offers aspiring developers hands-on experience through practical project-based learning. 
+        Enhance your web development skills, collaborate on real-world assignments, receive dedicated mentorship, and earn an industry-recognized certificate to accelerate your professional journey.
+      </p>
+
+      <!-- Basic Form (Title, Single Input, Button Below) -->
+      <div class="form-container">
+        <h2 class="form-title">Apply for Internship</h2>
+        <form class="intern-form" id="internForm">
+          <div class="input-group">
+            <label for="emailInput" class="input-label">Email Address</label>
+            <input 
+              type="email" 
+              id="emailInput" 
+              class="form-input" 
+              placeholder="Enter your email address" 
+              required
+            >
+          </div>
+          <button type="submit" class="submit-btn">Submit Application</button>
+        </form>
+        <div class="form-message" id="formMessage"></div>
+      </div>
+
+    </div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

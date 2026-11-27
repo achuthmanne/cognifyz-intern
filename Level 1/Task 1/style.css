@@ -1,0 +1,256 @@
+/* Reset & Base Styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background-color: #ffffff;
+  color: #334155;
+  min-height: 100vh;
+}
+
+/* Header & Navbar: Full width, Balanced Medium Height, Zero Elevations */
+.navbar-header {
+  width: 100%;
+  background-color: #ffffff;
+  border-bottom: 1px solid #e2e8f0;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  box-shadow: none !important;
+}
+
+.navbar {
+  width: 100%;
+  padding: 12px 40px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+/* Left: Big & Clear Logo */
+.nav-logo {
+  display: inline-flex;
+  align-items: center;
+  text-decoration: none;
+}
+
+.nav-logo img {
+  height: 58px;
+  width: auto;
+  object-fit: contain;
+  display: block;
+}
+
+/* Right: Navigation Links (No Underlines) */
+.nav-menu {
+  display: flex;
+  list-style: none;
+  align-items: center;
+  gap: 36px;
+}
+
+.nav-item {
+  position: relative;
+}
+
+.nav-link {
+  font-size: 16px;
+  font-weight: 500;
+  color: #334155;
+  text-decoration: none;
+  padding: 8px 10px;
+  transition: color 0.2s ease;
+}
+
+/* Hover & Active (Text color only, zero underline) */
+.nav-link:hover {
+  color: #0083B0;
+}
+
+.nav-link.active {
+  color: #0083B0;
+  font-weight: 600;
+}
+
+/* Main Content Container */
+.main-container {
+  width: 100%;
+  padding: 40px 40px 80px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.content-wrapper {
+  width: 100%;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* Centered Banner Image */
+.image-box {
+  width: 100%;
+  max-width: 860px;
+  border-radius: 14px;
+  overflow: hidden;
+  border: 1px solid #e2e8f0;
+  background-color: #f8fafc;
+}
+
+.image-box img {
+  width: 100%;
+  height: auto;
+  display: block;
+  object-fit: cover;
+}
+
+/* Heading: Full Width */
+.main-heading {
+  width: 100%;
+  font-size: 32px;
+  font-weight: 700;
+  color: #0f172a;
+  margin-top: 32px;
+  margin-bottom: 16px;
+  line-height: 1.3;
+}
+
+/* Paragraph: Full Width */
+.main-description {
+  width: 100%;
+  max-width: 100%;
+  font-size: 16.5px;
+  line-height: 1.85;
+  color: #64748b;
+  padding: 0 20px;
+  margin-bottom: 45px;
+}
+
+.main-description strong {
+  color: #0083B0;
+  font-weight: 600;
+}
+
+/* Form Container: Neat, Clean, Centered */
+.form-container {
+  width: 100%;
+  max-width: 500px;
+  padding: 34px 28px;
+  background-color: #f8fafc;
+  border: 1px solid #e2e8f0;
+  border-radius: 14px;
+  text-align: left;
+}
+
+.form-title {
+  font-size: 20px;
+  font-weight: 600;
+  color: #0f172a;
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+.intern-form {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.input-group {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.input-label {
+  font-size: 14px;
+  font-weight: 500;
+  color: #475569;
+}
+
+.form-input {
+  width: 100%;
+  padding: 13px 16px;
+  font-size: 15px;
+  font-family: inherit;
+  color: #1e293b;
+  background-color: #ffffff;
+  border: 1.5px solid #cbd5e1;
+  border-radius: 8px;
+  outline: none;
+  transition: all 0.2s ease;
+}
+
+.form-input:focus {
+  border-color: #0083B0;
+  box-shadow: 0 0 0 3px rgba(0, 131, 176, 0.12);
+}
+
+.form-input::placeholder {
+  color: #94a3b8;
+}
+
+.submit-btn {
+  width: 100%;
+  padding: 13px 20px;
+  font-size: 16px;
+  font-weight: 600;
+  font-family: inherit;
+  color: #ffffff;
+  background: linear-gradient(90deg, #0083B0, #00B4DB);
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: transform 0.15s ease, opacity 0.2s ease;
+}
+
+.submit-btn:hover {
+  opacity: 0.94;
+  transform: translateY(-1px);
+}
+
+.submit-btn:active {
+  transform: translateY(0);
+}
+
+.form-message {
+  margin-top: 14px;
+  font-size: 14px;
+  font-weight: 500;
+  text-align: center;
+  display: none;
+}
+
+.form-message.success {
+  display: block;
+  color: #16a34a;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .navbar {
+    padding: 10px 20px;
+  }
+  .nav-menu {
+    gap: 18px;
+  }
+  .main-heading {
+    font-size: 24px;
+  }
+  .main-description {
+    font-size: 15px;
+    padding: 0 10px;
+  }
+  .main-container {
+    padding: 30px 16px 60px;
+  }
+  .form-container {
+    padding: 24px 20px;
+  }
+}
