@@ -14,42 +14,17 @@
 </head>
 <body>
 
-  <!-- Full-Width Top Announcement Banner Line with Interactive Switching -->
+  <!-- Full-Width Responsive Top Announcement Banner (Auto-switches to 2nd headline in mobile view) -->
   <aside class="top-banner-bar">
     <div class="banner-container">
-      
-      <!-- Left Slot: Shows < Button on Slide 2 -->
-      <div class="banner-side-slot left">
-        <button class="glass-nav-btn hidden" id="bannerPrevBtn" aria-label="Previous Heading">
-          <svg class="glass-arrow-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
-            <polyline points="15 18 9 12 15 6"></polyline>
-          </svg>
-        </button>
-      </div>
-
-      <!-- Middle: Dynamic Sliding Headings -->
-      <div class="banner-center-viewport">
-        <div class="banner-slider-track" id="bannerSliderTrack">
-          <!-- Heading 1 -->
-          <div class="banner-slide active" id="slide1">
-            <span>Responsive Webpage Design using CSS Media Queries</span>
-          </div>
-          <!-- Heading 2 -->
-          <div class="banner-slide" id="slide2">
-            <span>Mobile-Friendly Navigation with Collapsible Hamburger Menu</span>
-          </div>
-        </div>
-      </div>
-
-      <!-- Right Slot: Shows > Button on Slide 1 -->
-      <div class="banner-side-slot right">
-        <button class="glass-nav-btn" id="bannerNextBtn" aria-label="Next Heading">
-          <svg class="glass-arrow-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
-            <polyline points="9 18 15 12 9 6"></polyline>
-          </svg>
-        </button>
-      </div>
-
+      <!-- Headline 1: Visible on Desktop / Tablet -->
+      <p class="banner-text desktop-headline">
+        <span>Responsive Webpage Design using CSS Media Queries</span>
+      </p>
+      <!-- Headline 2: Automatically visible on Mobile View -->
+      <p class="banner-text mobile-headline">
+        <span>Mobile-Friendly Navigation with Collapsible Hamburger Menu</span>
+      </p>
     </div>
   </aside>
 
@@ -68,7 +43,7 @@
       <nav class="header-nav-right" id="desktopNav" aria-label="Main Navigation">
         <ul class="nav-links-list">
           <li class="nav-link-item">
-            <a href="#" class="nav-item-link active">Home</a>
+            <a href="#home" class="nav-item-link active">Home</a>
           </li>
           <li class="nav-divider" aria-hidden="true"></li>
           <li class="nav-link-item">
@@ -101,7 +76,7 @@
     <!-- Mobile Collapsible Navigation Menu Drawer -->
     <div class="mobile-nav-drawer" id="mobileNavDrawer">
       <ul class="mobile-nav-list">
-        <li><a href="#" class="mobile-nav-link active">Home</a></li>
+        <li><a href="#home" class="mobile-nav-link active">Home</a></li>
         <li><a href="#about" class="mobile-nav-link">About Us</a></li>
         <li><a href="#services" class="mobile-nav-link">Services</a></li>
         <li><a href="#careers" class="mobile-nav-link">Careers</a></li>
@@ -114,14 +89,15 @@
   <main class="page-content" id="pageContent">
     
     <!-- Hero Section (Left: Matter, Right: Tech Illustration) -->
-    <section class="hero-section">
+    <section class="hero-section" id="home">
       <div class="hero-container">
         
         <!-- Left Column: Matter / Text -->
         <div class="hero-content-col">
           
           <h1 class="hero-headline">
-            Architecting Modern &amp; <span class="gradient-text">Responsive</span> Digital Experiences
+            <span class="headline-line">Architecting Modern &amp;</span>
+            <span class="headline-line"><span class="gradient-text">Responsive</span> Digital Experiences</span>
           </h1>
           
           <p class="hero-description">
@@ -155,8 +131,316 @@
       </div>
     </section>
 
+          <!-- About Us Section (Pure Matter / Story, Zero Cards - Distinct from Services) -->
+    <section class="about-section" id="about">
+      <div class="about-content-box">
+        <h2 class="about-title">About Us</h2>
+        <div class="about-matter">
+          <p>
+            Cognifyz Technologies is a premier technology solutions and talent development firm dedicated to engineering next-generation, high-performance web products. We specialize in building fluid, adaptive digital interfaces that respond intuitively across diverse user environments, viewports, and device orientations.
+          </p>
+          <p>
+            Our core mission centers around architecting modern, accessible, and lightweight digital ecosystems. By leveraging the full power of CSS3 media queries, semantic HTML5, and modular front-end principles, we eliminate layout shifts, optimize rendering speeds, and deliver consistent, zero-drift user experiences from compact smartphone screens to ultra-wide desktop displays.
+          </p>
+          <p>
+            Beyond enterprise product engineering, Cognifyz is deeply committed to bridging the gap between academic learning and real-world software development. Through structured experiential cohorts and hands-on technical internships, we empower the next generation of engineers to master responsive web design, industry-standard frameworks, and modern web architectures.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="services-section" id="services">
+      
+      <!-- Section Header -->
+      <div class="services-header">
+        <h2 class="services-title">Our Services</h2>
+        <p class="services-lead">
+          We deliver end-to-end web engineering, adaptive front-end systems, and performance-driven digital solutions tailored for modern multi-device enterprise scale. Our engineering methodologies combine responsive CSS3 design patterns, modular architecture, and comprehensive cross-browser accessibility to ensure seamless, high-speed digital experiences across all devices.
+        </p>
+      </div>
+
+      <!-- Services Grid (4 Clean White Cards, No Borders, No Shadows) -->
+      <div class="services-grid">
+        
+        <!-- Service 1 -->
+        <div class="service-card">
+          <div class="service-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect>
+              <line x1="8" y1="21" x2="16" y2="21"></line>
+              <line x1="12" y1="17" x2="12" y2="21"></line>
+            </svg>
+          </div>
+          <h3 class="service-title">Responsive Web Engineering</h3>
+          <p class="service-desc">
+            Crafting fluid, pixel-perfect web interfaces using modern CSS3 media queries, flexbox, and dynamic viewport breakpoints that adapt effortlessly to any screen size.
+          </p>
+          <div class="service-tag">CSS3 Media Queries</div>
+        </div>
+
+        <!-- Service 2 -->
+        <div class="service-card">
+          <div class="service-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="5" y="2" width="14" height="20" rx="2" ry="2"></rect>
+              <line x1="12" y1="18" x2="12.01" y2="18"></line>
+            </svg>
+          </div>
+          <h3 class="service-title">Mobile-First UI/UX Systems</h3>
+          <p class="service-desc">
+            Designing touch-friendly mobile navigation, smooth collapsible hamburger drawers, and thumb-zone friendly layouts engineered with zero layout shift.
+          </p>
+          <div class="service-tag">Mobile Navigation</div>
+        </div>
+
+        <!-- Service 3 -->
+        <div class="service-card">
+          <div class="service-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <polyline points="16 18 22 12 16 6"></polyline>
+              <polyline points="8 6 2 12 8 18"></polyline>
+            </svg>
+          </div>
+          <h3 class="service-title">Front-End Architecture</h3>
+          <p class="service-desc">
+            Structuring modular, maintainable front-end codebases using semantic HTML5, clean CSS architectures, and fast vanilla JavaScript.
+          </p>
+          <div class="service-tag">Modular Codebases</div>
+        </div>
+
+        <!-- Service 4 -->
+        <div class="service-card">
+          <div class="service-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="12" cy="12" r="10"></circle>
+              <polyline points="12 6 12 12 16 14"></polyline>
+            </svg>
+          </div>
+          <h3 class="service-title">Performance Optimization</h3>
+          <p class="service-desc">
+            Comprehensive cross-browser testing and speed optimization to ensure instantaneous rendering, high accessibility, and flawless user experiences.
+          </p>
+          <div class="service-tag">High Performance</div>
+        </div>
+
+      </div>
+
+    </section>
+          <!-- Careers Section (Grand Scale, Zero Clutter) -->
+    <section class="careers-section" id="careers">
+      
+      <!-- Section Header -->
+      <div class="careers-header">
+        <h2 class="careers-title">Careers &amp; Opportunities</h2>
+        <p class="careers-lead">
+          Join our engineering cohorts at Cognifyz Technologies. We offer hands-on internships, associate developer tracks, and collaborative opportunities designed to accelerate your real-world web development career.
+        </p>
+      </div>
+
+      <!-- Careers Cards Grid (3 Grand Pure White Cards, Zero Clutter) -->
+      <div class="careers-grid">
+        
+        <!-- Role 1 -->
+        <div class="career-card">
+          <div class="career-badge">Engineering Cohort</div>
+          <h3 class="career-role-title">Frontend Web Developer Intern</h3>
+          <p class="career-role-desc">
+            Work directly on production-grade responsive web applications. You will build fluid, multi-device interfaces using modern HTML5, CSS3 media queries, front-end framework architectures, and vanilla JavaScript.
+          </p>
+          <div class="career-action-row">
+            <a href="#contact" class="career-apply-btn">
+              <span>Apply Now</span>
+              <svg class="btn-arrow" viewBox="0 0 20 20" fill="currentColor">
+                <path fill-rule="evenodd" d="M10.293 3.293a1 1 0 011.414 0l6 6a1 1 0 010 1.414l-6 6a1 1 0 01-1.414-1.414L14.586 11H3a1 1 0 110-2h11.586l-4.293-4.293a1 1 0 010-1.414z" clip-rule="evenodd"/>
+              </svg>
+            </a>
+          </div>
+        </div>
+
+        <!-- Role 2 -->
+        <div class="career-card">
+          <div class="career-badge">Design Systems</div>
+          <h3 class="career-role-title">UI/UX &amp; Responsive Web Designer</h3>
+          <p class="career-role-desc">
+            Architect intuitive, accessible user interfaces and component design systems. You will translate wireframes into fluid, mobile-first responsive prototypes with zero layout drift across smartphones, tablets, and desktops.
+          </p>
+          <div class="career-action-row">
+            <a href="#contact" class="career-apply-btn">
+              <span>Apply Now</span>
+              <svg class="btn-arrow" viewBox="0 0 20 20" fill="currentColor">
+                <path fill-rule="evenodd" d="M10.293 3.293a1 1 0 011.414 0l6 6a1 1 0 010 1.414l-6 6a1 1 0 01-1.414-1.414L14.586 11H3a1 1 0 110-2h11.586l-4.293-4.293a1 1 0 010-1.414z" clip-rule="evenodd"/>
+              </svg>
+            </a>
+          </div>
+        </div>
+
+        <!-- Role 3 -->
+        <div class="career-card">
+          <div class="career-badge">Web Architecture</div>
+          <h3 class="career-role-title">Full-Stack Development Associate</h3>
+          <p class="career-role-desc">
+            Engineer scalable client-server architectures, integrate RESTful APIs, and optimize web applications for high performance, cross-browser compatibility, and enterprise-grade reliability.
+          </p>
+          <div class="career-action-row">
+            <a href="#contact" class="career-apply-btn">
+              <span>Apply Now</span>
+              <svg class="btn-arrow" viewBox="0 0 20 20" fill="currentColor">
+                <path fill-rule="evenodd" d="M10.293 3.293a1 1 0 011.414 0l6 6a1 1 0 010 1.414l-6 6a1 1 0 01-1.414-1.414L14.586 11H3a1 1 0 110-2h11.586l-4.293-4.293a1 1 0 010-1.414z" clip-rule="evenodd"/>
+              </svg>
+            </a>
+          </div>
+        </div>
+
+      </div>
+
+    </section>
+
+    <!-- Contact Section (Grand Scale, Pure White Box, Zero Elevation) -->
+    <section class="contact-section" id="contact">
+      
+      <!-- Section Header -->
+      <div class="contact-header">
+        <h2 class="contact-title">Contact Us</h2>
+        <p class="contact-lead">
+          Have questions regarding our engineering internship programs, technical certifications, or corporate collaborations? Connect with our team directly.
+        </p>
+      </div>
+
+      <!-- Contact Container: 2-Column Desktop Grid -->
+      <div class="contact-card-box">
+        
+        <!-- Left Column: Contact Information -->
+        <div class="contact-info-col">
+          <h3 class="contact-subtitle">Get in Touch</h3>
+          <p class="contact-info-desc">
+            We are here to support your learning path and answer any inquiries about our upcoming cohorts and development programs.
+          </p>
+
+          <div class="contact-details-list">
+            
+            <div class="contact-item">
+              <div class="contact-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                  <polyline points="22,6 12,13 2,6"></polyline>
+                </svg>
+              </div>
+              <div class="contact-item-text">
+                <span class="contact-item-label">Email Inquiries</span>
+                <a href="mailto:info@cognifyz.com" class="contact-item-value">info@cognifyz.com</a>
+              </div>
+            </div>
+
+            <div class="contact-item">
+              <div class="contact-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+                </svg>
+              </div>
+              <div class="contact-item-text">
+                <span class="contact-item-label">Direct Line</span>
+                <span class="contact-item-value">+91 (800) 234-5678</span>
+              </div>
+            </div>
+
+            <div class="contact-item">
+              <div class="contact-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                  <circle cx="12" cy="10" r="3"></circle>
+                </svg>
+              </div>
+              <div class="contact-item-text">
+                <span class="contact-item-label">Location</span>
+                <span class="contact-item-value">Cognifyz Digital Hub, India</span>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+        <!-- Right Column: Interactive Contact / Application Form -->
+        <div class="contact-form-col">
+          <form class="contact-form" onsubmit="event.preventDefault(); alert('Thank you! Your message has been sent successfully.');">
+            
+            <div class="form-row">
+              <div class="form-group">
+                <label for="name" class="form-label">Full Name</label>
+                <input type="text" id="name" class="form-input" placeholder="e.g. Achuth Manne" required>
+              </div>
+              <div class="form-group">
+                <label for="email" class="form-label">Email Address</label>
+                <input type="email" id="email" class="form-input" placeholder="e.g. achuth@example.com" required>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="track" class="form-label">Track / Domain of Interest</label>
+              <div class="custom-select-wrap">
+                <select id="track" class="form-select" required>
+                  <option value="" disabled selected>Select Track / Area of Interest</option>
+                  <option value="frontend">Frontend Web Development Intern</option>
+                  <option value="uiux">UI/UX &amp; Responsive Web Designer</option>
+                  <option value="fullstack">Full-Stack Development Associate</option>
+                  <option value="general">General Inquiry / Collaboration</option>
+                </select>
+                <div class="select-chevron">
+                  <svg viewBox="0 0 20 20" fill="currentColor">
+                    <path fill-rule="evenodd" d="M5.293 7.293a1 1 0 011.414 0L10 10.586l3.293-3.293a1 1 0 111.414 1.414l-4 4a1 1 0 01-1.414 0l-4-4a1 1 0 010-1.414z" clip-rule="evenodd"/>
+                  </svg>
+                </div>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="message" class="form-label">Message / Note</label>
+              <textarea id="message" class="form-textarea" rows="4" placeholder="Tell us about your learning background and interest..." required></textarea>
+            </div>
+
+            <button type="submit" class="contact-submit-btn">
+              <span>Send Message</span>
+              <svg class="btn-arrow" viewBox="0 0 20 20" fill="currentColor">
+                <path fill-rule="evenodd" d="M10.293 3.293a1 1 0 011.414 0l6 6a1 1 0 010 1.414l-6 6a1 1 0 01-1.414-1.414L14.586 11H3a1 1 0 110-2h11.586l-4.293-4.293a1 1 0 010-1.414z" clip-rule="evenodd"/>
+              </svg>
+            </button>
+
+          </form>
+        </div>
+
+      </div>
+
+    </section>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+      <div class="footer-container">
+        <div class="footer-left">
+          <p class="footer-copy">&copy; 2026 Cognifyz Technologies. All Rights Reserved. Crafted for Level 2 Task 2 Internship.</p>
+        </div>
+        <div class="footer-right">
+          <a href="#home" class="footer-link">Home</a>
+          <a href="#about" class="footer-link">About Us</a>
+          <a href="#services" class="footer-link">Services</a>
+          <a href="#careers" class="footer-link">Careers</a>
+          <a href="#contact" class="footer-link">Contact</a>
+        </div>
+      </div>
+    </footer>
   </main>
 
   <script src="script.js"></script>
 </body>
 </html>
+
+
+
+
+
+
+
+
+
+
+
+

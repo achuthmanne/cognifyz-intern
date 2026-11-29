@@ -49,9 +49,10 @@ This repository contains the completed tasks for **Level 1** and **Level 2**, im
 ### 🔹 Task 2: Responsive Web Design & Mobile Hamburger Navigation
 * **Path:** `Level 2/Task 2/`
 * **Features:**
-  * **Interactive Top Announcement Banner:**
-    * Full-width purple-to-magenta gradient header line (`linear-gradient(90deg, #4f46e5, #7c3aed, #a855f7, #ec4899)`) with round glass arrow controls.
-    * Smooth sliding transition between dual task headlines.
+  * **Dynamic Responsive Top Announcement Banner:**
+    * Full-width purple-to-magenta gradient header line (`linear-gradient(90deg, #4f46e5, #7c3aed, #a855f7, #ec4899)`).
+    * **Desktop View:** Automatically displays Task Headline 1: *"Responsive Webpage Design using CSS Media Queries"*.
+    * **Mobile View:** Automatically switches via pure CSS Media Queries to Task Headline 2: *"Mobile-Friendly Navigation with Collapsible Hamburger Menu"* without manual button toggles.
   * **Clean Floating Boxed Navbar:**
     * Pure crisp white box (`#ffffff`) with subtle rounded corners and zero elevation/borders on an ambient soft slate background (`#f1f5f9`).
     * High-definition `logo.webp` on left and right-aligned navigation links with hairline vertical dividers (`#cbd5e1`).
@@ -76,4 +77,5 @@ This repository contains the completed tasks for **Level 1** and **Level 2**, im
 ## 👨‍💻 Author
 * **Achuth Manne**
 * [GitHub Profile](https://github.com/achuthmanne)
+
 
