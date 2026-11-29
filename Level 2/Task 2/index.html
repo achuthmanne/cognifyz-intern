@@ -1,0 +1,184 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cognifyz Technologies - Level 2 Task 2 | Responsive Design</title>
+  
+  <!-- Google Fonts: Poppins -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Full-Width Top Announcement Banner Line with Interactive Switching -->
+  <aside class="top-banner-bar">
+    <div class="banner-container">
+      
+      <!-- Left Slot: Shows < Button on Slide 2 -->
+      <div class="banner-side-slot left">
+        <button class="glass-nav-btn hidden" id="bannerPrevBtn" aria-label="Previous Heading">
+          <svg class="glass-arrow-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+            <polyline points="15 18 9 12 15 6"></polyline>
+          </svg>
+        </button>
+      </div>
+
+      <!-- Middle: Dynamic Sliding Headings -->
+      <div class="banner-center-viewport">
+        <div class="banner-slider-track" id="bannerSliderTrack">
+          <!-- Heading 1 -->
+          <div class="banner-slide active" id="slide1">
+            <span>Responsive Webpage Design using CSS Media Queries</span>
+          </div>
+          <!-- Heading 2 -->
+          <div class="banner-slide" id="slide2">
+            <span>Mobile-Friendly Navigation with Collapsible Hamburger Menu</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Right Slot: Shows > Button on Slide 1 -->
+      <div class="banner-side-slot right">
+        <button class="glass-nav-btn" id="bannerNextBtn" aria-label="Next Heading">
+          <svg class="glass-arrow-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+            <polyline points="9 18 15 12 9 6"></polyline>
+          </svg>
+        </button>
+      </div>
+
+    </div>
+  </aside>
+
+  <!-- Clean Boxed Navbar (No Borders, No Elevations/Shadows) -->
+  <header class="site-header">
+    <div class="header-box-container">
+      
+      <!-- Left: Cognifyz Logo -->
+      <div class="header-logo-left">
+        <a href="#" class="logo-link">
+          <img src="logo.webp" alt="Cognifyz Technologies" class="header-logo-img">
+        </a>
+      </div>
+
+      <!-- Right: Desktop Navigation Links with Vertical Dividers -->
+      <nav class="header-nav-right" id="desktopNav" aria-label="Main Navigation">
+        <ul class="nav-links-list">
+          <li class="nav-link-item">
+            <a href="#" class="nav-item-link active">Home</a>
+          </li>
+          <li class="nav-divider" aria-hidden="true"></li>
+          <li class="nav-link-item">
+            <a href="#about" class="nav-item-link">About Us</a>
+          </li>
+          <li class="nav-divider" aria-hidden="true"></li>
+          <li class="nav-link-item">
+            <a href="#services" class="nav-item-link">Services</a>
+          </li>
+          <li class="nav-divider" aria-hidden="true"></li>
+          <li class="nav-link-item">
+            <a href="#careers" class="nav-item-link">Careers</a>
+          </li>
+          <li class="nav-divider" aria-hidden="true"></li>
+          <li class="nav-link-item">
+            <a href="#contact" class="nav-item-link">Contact</a>
+          </li>
+        </ul>
+      </nav>
+
+      <!-- Mobile Hamburger Toggle Button -->
+      <button class="hamburger-btn" id="hamburgerBtn" aria-label="Toggle navigation menu" aria-expanded="false">
+        <span class="bar bar-1"></span>
+        <span class="bar bar-2"></span>
+        <span class="bar bar-3"></span>
+      </button>
+
+    </div>
+
+    <!-- Mobile Collapsible Navigation Menu Drawer -->
+    <div class="mobile-nav-drawer" id="mobileNavDrawer">
+      <ul class="mobile-nav-list">
+        <li><a href="#" class="mobile-nav-link active">Home</a></li>
+        <li><a href="#about" class="mobile-nav-link">About Us</a></li>
+        <li><a href="#services" class="mobile-nav-link">Services</a></li>
+        <li><a href="#careers" class="mobile-nav-link">Careers</a></li>
+        <li><a href="#contact" class="mobile-nav-link">Contact</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <!-- Main Webpage Content Canvas: Hero Section -->
+  <main class="page-content" id="pageContent">
+    
+    <!-- Hero Section (Left: Matter, Right: Tech Illustration) -->
+    <section class="hero-section">
+      <div class="hero-container">
+        
+        <!-- Left Column: Matter / Text -->
+        <div class="hero-content-col">
+          <div class="hero-badge">
+            <span class="badge-dot"></span>
+            <span>Responsive Web Engineering</span>
+          </div>
+          
+          <h1 class="hero-headline">
+            Architecting Modern &amp; <span class="gradient-text">Responsive</span> Digital Experiences
+          </h1>
+          
+          <p class="hero-description">
+            At Cognifyz Technologies, we build fluid, multi-device web interfaces powered by modern CSS media queries. 
+            Our engineering approach ensures seamless user accessibility, adaptive layouts, and intelligent mobile navigation 
+            across desktops, tablets, and smartphones.
+          </p>
+
+          <!-- CTA Row -->
+          <div class="hero-actions-row">
+            <a href="#explore" class="hero-primary-btn">
+              <span>Explore Architecture</span>
+              <svg class="btn-arrow" viewBox="0 0 20 20" fill="currentColor">
+                <path fill-rule="evenodd" d="M10.293 3.293a1 1 0 011.414 0l6 6a1 1 0 010 1.414l-6 6a1 1 0 01-1.414-1.414L14.586 11H3a1 1 0 110-2h11.586l-4.293-4.293a1 1 0 010-1.414z" clip-rule="evenodd"/>
+              </svg>
+            </a>
+            <a href="#about" class="hero-secondary-btn">
+              <span>Learn Media Queries</span>
+            </a>
+          </div>
+
+          <!-- Metric Highlights -->
+          <div class="hero-metrics-row">
+            <div class="metric-item">
+              <span class="metric-value">100%</span>
+              <span class="metric-label">Fluid Responsive</span>
+            </div>
+            <div class="metric-divider"></div>
+            <div class="metric-item">
+              <span class="metric-value">Mobile-First</span>
+              <span class="metric-label">Breakpoints Logic</span>
+            </div>
+            <div class="metric-divider"></div>
+            <div class="metric-item">
+              <span class="metric-value">Zero Drift</span>
+              <span class="metric-label">Cross-Device UX</span>
+            </div>
+          </div>
+
+        </div>
+
+        <!-- Right Column: Tech Developer Illustration -->
+        <div class="hero-image-col">
+          <div class="hero-image-wrap">
+            <img src="hero_vector.png" alt="Cognifyz Web Engineering Illustration" class="hero-illustration-img">
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

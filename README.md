@@ -46,12 +46,29 @@ This repository contains the completed tasks for **Level 1** and **Level 2**, im
     * Incorporates 4 authentic high-resolution Cognifyz campus and team photos (`grid_img1.jpg` – `grid_img4.jpg`).
     * Zero image cropping on mobile with fluid natural scaling, sharp card borders, and responsive typography.
 
+### 🔹 Task 2: Responsive Web Design & Mobile Hamburger Navigation
+* **Path:** `Level 2/Task 2/`
+* **Features:**
+  * **Interactive Top Announcement Banner:**
+    * Full-width purple-to-magenta gradient header line (`linear-gradient(90deg, #4f46e5, #7c3aed, #a855f7, #ec4899)`) with round glass arrow controls.
+    * Smooth sliding transition between dual task headlines.
+  * **Clean Floating Boxed Navbar:**
+    * Pure crisp white box (`#ffffff`) with subtle rounded corners and zero elevation/borders on an ambient soft slate background (`#f1f5f9`).
+    * High-definition `logo.webp` on left and right-aligned navigation links with hairline vertical dividers (`#cbd5e1`).
+  * **Hero Section (Left Matter + Right Tech Developer Illustration):**
+    * **Left Column:** "Responsive Web Engineering" badge with glowing purple dot, bold gradient headline, descriptive technical copy on CSS media queries and digital architecture, dual CTA buttons (gradient primary button + white secondary button), and real-time metric counters (`100% Fluid Responsive`, `Mobile-First Breakpoints`, `Zero Drift Cross-Device UX`).
+    * **Right Column:** High-resolution tech developer/designer vector illustration (`hero_vector.png`) framed with responsive scaling and subtle ambient glow.
+  * **CSS Media Queries & Collapsible Hamburger Menu:**
+    * Fully adaptive across desktop (>1024px), tablet (820px), and mobile (600px & 480px).
+    * Desktop navigation collapses into an animated 3-bar hamburger button that morphs into an 'X' icon.
+    * Slide-down mobile drawer navigation with auto-close when links or outside canvas are clicked.
+
 ---
 
 ## 🛠️ Technologies Used
 * **HTML5:** Semantic document structure
-* **CSS3:** Flexbox, CSS Grid, Transitions, Media Queries, Responsive Design (Mobile-friendly)
-* **JavaScript (ES6):** DOM Manipulation, Event Listeners, Tab Switching Logic
+* **CSS3:** Flexbox, CSS Grid, Transitions, Media Queries, Responsive Design (Mobile-first)
+* **JavaScript (ES6):** DOM Manipulation, Event Listeners, Slider & Mobile Menu Logic
 * **Front-end Frameworks:** Bulma CSS v0.9.4 & Bootstrap v5.3.3
 
 ---

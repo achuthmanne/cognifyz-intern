@@ -1,0 +1,740 @@
+﻿/* ============================================================
+   Cognifyz Technologies - Level 2 Task 2: Responsive Design
+   Author: Achuth Manne
+   ============================================================ */
+
+/* CSS Reset & Box Sizing */
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html, body {
+  width: 100%;
+  max-width: 100%;
+  overflow-x: hidden;
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Poppins', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  background-color: #f1f5f9; /* Soft ambient light background */
+  color: #1e293b;
+  min-height: 100vh;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* ============================================================
+   1. Full-Width Top Banner Line (Purple-Magenta Gradient)
+   ============================================================ */
+.top-banner-bar {
+  width: 100%;
+  height: 42px; /* Sleek compact height */
+  background: linear-gradient(90deg, #4f46e5 0%, #7c3aed 30%, #a855f7 60%, #ec4899 100%);
+  color: #ffffff;
+  display: flex;
+  align-items: center;
+  position: relative;
+  z-index: 100;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.08);
+}
+
+.banner-container {
+  width: 100%;
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 0 24px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+/* Banner Side Slots */
+.banner-side-slot {
+  width: 28px;
+  height: 28px;
+  display: flex;
+  align-items: center;
+  flex-shrink: 0;
+}
+
+.banner-side-slot.left {
+  justify-content: flex-start;
+}
+
+.banner-side-slot.right {
+  justify-content: flex-end;
+}
+
+/* Circular Round Glass Buttons */
+.glass-nav-btn {
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.22);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  border: 1px solid rgba(255, 255, 255, 0.4);
+  color: #ffffff;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: all 0.25s cubic-bezier(0.4, 0, 0.2, 1);
+  padding: 0;
+  outline: none;
+}
+
+.glass-nav-btn:hover {
+  background: rgba(255, 255, 255, 0.38);
+  border-color: rgba(255, 255, 255, 0.65);
+  transform: scale(1.08);
+}
+
+.glass-nav-btn.hidden {
+  opacity: 0;
+  pointer-events: none;
+  visibility: hidden;
+}
+
+.glass-arrow-icon {
+  width: 13px;
+  height: 13px;
+  stroke: #ffffff;
+}
+
+/* Banner Middle: Centered Slider Viewport */
+.banner-center-viewport {
+  flex: 1;
+  overflow: hidden;
+  position: relative;
+  height: 26px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0 16px;
+}
+
+.banner-slider-track {
+  width: 100%;
+  height: 100%;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Banner Heading Slides */
+.banner-slide {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  font-size: 13px;
+  font-weight: 500;
+  color: #ffffff;
+  letter-spacing: 0.25px;
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(6px);
+  transition: opacity 0.3s cubic-bezier(0.4, 0, 0.2, 1), transform 0.3s cubic-bezier(0.4, 0, 0.2, 1), visibility 0.3s;
+  white-space: nowrap;
+}
+
+.banner-slide.active {
+  opacity: 1;
+  visibility: visible;
+  transform: translateY(0);
+}
+
+/* ============================================================
+   2. Clean Boxed Navbar (Pure White Box, No Borders, No Shadows)
+   ============================================================ */
+.site-header {
+  width: 100%;
+  background: transparent;
+  padding: 20px 24px 12px 24px;
+  position: relative;
+  z-index: 50;
+}
+
+.header-box-container {
+  width: 100%;
+  max-width: 1400px;
+  margin: 0 auto;
+  background-color: #ffffff; /* Crisp Pure White Nav Box */
+  border: none !important; /* Zero Borders */
+  box-shadow: none !important; /* Zero Elevation / Shadows */
+  border-radius: 14px;
+  padding: 12px 36px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  position: relative;
+}
+
+/* Left: Cognifyz Logo */
+.header-logo-left {
+  display: flex;
+  align-items: center;
+}
+
+.logo-link {
+  display: inline-flex;
+  align-items: center;
+  text-decoration: none;
+}
+
+.header-logo-img {
+  height: 60px; /* Big crisp logo */
+  width: auto;
+  object-fit: contain;
+  display: block;
+}
+
+/* Right: Navigation Links with Vertical Dividers */
+.header-nav-right {
+  display: flex;
+  align-items: center;
+}
+
+.nav-links-list {
+  display: flex;
+  align-items: center;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  gap: 0;
+}
+
+.nav-link-item {
+  display: inline-flex;
+  align-items: center;
+}
+
+.nav-item-link {
+  font-size: 17.5px;
+  line-height: 1.2;
+  letter-spacing: -0.25px;
+  font-weight: 500;
+  color: #0f172a !important; /* Solid Black */
+  text-decoration: none !important;
+  padding: 6px 16px;
+  transition: color 0.2s ease;
+  white-space: nowrap;
+  border-radius: 8px;
+}
+
+.nav-item-link:hover,
+.nav-item-link.active {
+  color: #7c3aed !important; /* Brand Purple */
+}
+
+/* Middle Vertical Dividers */
+.nav-divider {
+  width: 1px;
+  height: 20px;
+  background-color: #cbd5e1;
+  margin: 0 4px;
+}
+
+/* Mobile Hamburger Toggle Button (Hidden on Desktop) */
+.hamburger-btn {
+  display: none;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 5px;
+  width: 40px;
+  height: 40px;
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  padding: 0;
+  border-radius: 8px;
+  transition: background-color 0.2s ease;
+}
+
+.hamburger-btn:hover {
+  background-color: #f1f5f9;
+}
+
+.hamburger-btn .bar {
+  display: block;
+  width: 24px;
+  height: 2.5px;
+  background-color: #0f172a;
+  border-radius: 4px;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/* Hamburger Active / Opened State (Morphs to 'X') */
+.hamburger-btn.open .bar-1 {
+  transform: translateY(7.5px) rotate(45deg);
+}
+
+.hamburger-btn.open .bar-2 {
+  opacity: 0;
+  transform: translateX(-10px);
+}
+
+.hamburger-btn.open .bar-3 {
+  transform: translateY(-7.5px) rotate(-45deg);
+}
+
+/* Mobile Collapsible Drawer */
+.mobile-nav-drawer {
+  display: none;
+  max-width: 1400px;
+  margin: 8px auto 0 auto;
+  background: #ffffff;
+  border-radius: 12px;
+  padding: 16px 24px;
+  box-shadow: 0 8px 24px rgba(15, 23, 42, 0.08);
+  overflow: hidden;
+  max-height: 0;
+  opacity: 0;
+  transition: max-height 0.35s ease, opacity 0.3s ease, padding 0.3s ease;
+}
+
+.mobile-nav-drawer.open {
+  max-height: 320px;
+  opacity: 1;
+  padding: 16px 24px;
+}
+
+.mobile-nav-list {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  margin: 0;
+  padding: 0;
+}
+
+.mobile-nav-link {
+  display: block;
+  font-size: 16px;
+  font-weight: 500;
+  color: #0f172a;
+  text-decoration: none;
+  padding: 10px 14px;
+  border-radius: 8px;
+  transition: all 0.2s ease;
+}
+
+.mobile-nav-link:hover,
+.mobile-nav-link.active {
+  background-color: #f8fafc;
+  color: #7c3aed;
+  padding-left: 20px;
+}
+
+/* ============================================================
+   3. Main Page Content Canvas
+   ============================================================ */
+.page-content {
+  width: 100%;
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 10px 24px 60px 24px;
+}
+
+/* ============================================================
+   4. Hero Section (Left: Matter, Right: Tech Developer Illustration)
+   ============================================================ */
+.hero-section {
+  width: 100%;
+  padding: 24px 0 40px 0;
+}
+
+.hero-container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 48px;
+  width: 100%;
+}
+
+/* Left Column: Matter / Text */
+.hero-content-col {
+  flex: 1 1 54%;
+  max-width: 650px;
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+}
+
+/* Hero Badge */
+.hero-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background: rgba(79, 70, 229, 0.08);
+  color: #4f46e5;
+  font-size: 13px;
+  font-weight: 600;
+  padding: 6px 14px;
+  border-radius: 9999px;
+  width: fit-content;
+  letter-spacing: 0.3px;
+}
+
+.badge-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #7c3aed;
+  display: inline-block;
+  box-shadow: 0 0 0 3px rgba(124, 58, 237, 0.25);
+}
+
+/* Hero Headline */
+.hero-headline {
+  font-size: clamp(32px, 3.4vw, 50px);
+  font-weight: 800;
+  line-height: 1.18;
+  color: #0f172a;
+  letter-spacing: -0.8px;
+}
+
+/* Gradient Text Accent */
+.gradient-text {
+  background: linear-gradient(90deg, #4f46e5 0%, #7c3aed 50%, #ec4899 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* Hero Description */
+.hero-description {
+  font-size: 16px;
+  line-height: 1.7;
+  color: #475569;
+  font-weight: 400;
+  max-width: 580px;
+}
+
+/* Hero Actions / Buttons Row */
+.hero-actions-row {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin-top: 4px;
+  flex-wrap: wrap;
+}
+
+/* Primary Button (Gradient matching user reference) */
+.hero-primary-btn {
+  background: linear-gradient(90deg, #4f46e5 0%, #7c3aed 50%, #ec4899 100%);
+  color: #ffffff;
+  font-size: 15.5px;
+  font-weight: 600;
+  padding: 13px 28px;
+  border-radius: 10px;
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  transition: all 0.25s cubic-bezier(0.4, 0, 0.2, 1);
+  box-shadow: 0 4px 14px rgba(124, 58, 237, 0.25);
+  border: none;
+}
+
+.hero-primary-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 22px rgba(124, 58, 237, 0.38);
+}
+
+.btn-arrow {
+  width: 18px;
+  height: 18px;
+  transition: transform 0.2s ease;
+}
+
+.hero-primary-btn:hover .btn-arrow {
+  transform: translateX(4px);
+}
+
+/* Secondary Button */
+.hero-secondary-btn {
+  background: #ffffff;
+  color: #1e293b;
+  font-size: 15.5px;
+  font-weight: 600;
+  padding: 13px 26px;
+  border-radius: 10px;
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+  border: 1px solid #cbd5e1;
+  transition: all 0.25s ease;
+}
+
+.hero-secondary-btn:hover {
+  background: #f8fafc;
+  border-color: #94a3b8;
+  color: #0f172a;
+  transform: translateY(-2px);
+}
+
+/* Metric Highlights Row */
+.hero-metrics-row {
+  display: flex;
+  align-items: center;
+  gap: 28px;
+  margin-top: 14px;
+  padding-top: 22px;
+  border-top: 1px solid #e2e8f0;
+  flex-wrap: wrap;
+}
+
+.metric-item {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.metric-value {
+  font-size: 20px;
+  font-weight: 700;
+  color: #0f172a;
+  line-height: 1.2;
+}
+
+.metric-label {
+  font-size: 13px;
+  font-weight: 500;
+  color: #64748b;
+}
+
+.metric-divider {
+  width: 1px;
+  height: 32px;
+  background-color: #e2e8f0;
+}
+
+/* Right Column: Tech Illustration */
+.hero-image-col {
+  flex: 1 1 46%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+}
+
+.hero-image-wrap {
+  width: 100%;
+  max-width: 560px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.hero-illustration-img {
+  width: 100%;
+  max-width: 520px;
+  height: auto;
+  object-fit: contain;
+  display: block;
+  filter: drop-shadow(0 12px 28px rgba(99, 102, 241, 0.12));
+  transition: transform 0.3s ease;
+}
+
+.hero-illustration-img:hover {
+  transform: translateY(-4px) scale(1.01);
+}
+
+/* ============================================================
+   5. Responsive Design with CSS Media Queries
+   ============================================================ */
+
+/* Large Tablets & Medium Laptops */
+@media (max-width: 1024px) {
+  .hero-container {
+    gap: 32px;
+  }
+
+  .hero-headline {
+    font-size: 36px;
+  }
+
+  .hero-illustration-img {
+    max-width: 440px;
+  }
+
+  .nav-item-link {
+    font-size: 16px;
+    padding: 6px 12px;
+  }
+}
+
+/* Tablets (Collapses Desktop Nav into Hamburger) */
+@media (max-width: 820px) {
+  .site-header {
+    padding: 14px 16px 8px 16px;
+  }
+
+  .header-box-container {
+    padding: 10px 20px;
+  }
+
+  .header-logo-img {
+    height: 48px;
+  }
+
+  /* Hide Desktop Nav */
+  .header-nav-right {
+    display: none;
+  }
+
+  /* Show Hamburger Button */
+  .hamburger-btn {
+    display: flex;
+  }
+
+  /* Enable Mobile Drawer */
+  .mobile-nav-drawer {
+    display: block;
+  }
+
+  /* Stack Hero Section */
+  .hero-container {
+    flex-direction: column-reverse;
+    text-align: center;
+    gap: 36px;
+    align-items: center;
+  }
+
+  .hero-content-col {
+    align-items: center;
+    max-width: 100%;
+  }
+
+  .hero-badge {
+    margin: 0 auto;
+  }
+
+  .hero-headline {
+    font-size: 32px;
+  }
+
+  .hero-description {
+    margin: 0 auto;
+    font-size: 15px;
+  }
+
+  .hero-actions-row {
+    justify-content: center;
+  }
+
+  .hero-metrics-row {
+    justify-content: center;
+    gap: 20px;
+  }
+
+  .hero-illustration-img {
+    max-width: 380px;
+  }
+}
+
+/* Mobile Phones (Standard) */
+@media (max-width: 600px) {
+  .top-banner-bar {
+    height: auto;
+    min-height: 38px;
+    padding: 6px 0;
+  }
+
+  .banner-container {
+    padding: 0 12px;
+  }
+
+  .banner-slide {
+    font-size: 11px;
+    white-space: normal;
+    line-height: 1.35;
+  }
+
+  .banner-center-viewport {
+    height: 34px;
+  }
+
+  .glass-nav-btn {
+    width: 22px;
+    height: 22px;
+  }
+
+  .glass-arrow-icon {
+    width: 11px;
+    height: 11px;
+  }
+
+  .header-box-container {
+    padding: 8px 16px;
+  }
+
+  .header-logo-img {
+    height: 42px;
+  }
+
+  .hero-section {
+    padding: 16px 0 32px 0;
+  }
+
+  .hero-headline {
+    font-size: 26px;
+  }
+
+  .hero-description {
+    font-size: 14.5px;
+    line-height: 1.6;
+  }
+
+  .hero-illustration-img {
+    max-width: 310px;
+  }
+
+  .metric-divider {
+    display: none;
+  }
+
+  .hero-metrics-row {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 12px;
+    width: 100%;
+    text-align: center;
+  }
+}
+
+/* Small Screen Mobile */
+@media (max-width: 480px) {
+  .hero-headline {
+    font-size: 23px;
+    letter-spacing: -0.4px;
+  }
+
+  .hero-actions-row {
+    flex-direction: column;
+    width: 100%;
+    gap: 12px;
+  }
+
+  .hero-primary-btn,
+  .hero-secondary-btn {
+    width: 100%;
+    justify-content: center;
+    padding: 12px 20px;
+    font-size: 14.5px;
+  }
+
+  .hero-illustration-img {
+    max-width: 260px;
+  }
+}
