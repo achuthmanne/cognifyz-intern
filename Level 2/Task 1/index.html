@@ -1,0 +1,173 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Level 2 Task 1 | Front-end Frameworks</title>
+  
+  <!-- Google Fonts: Poppins -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  
+  <!-- Framework CDNs (Bulma & Bootstrap 5) -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bulma@0.9.4/css/bulma.min.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css">
+  
+  <!-- Custom Overrides & Clean Styles -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Main Container -->
+  <main class="page-container">
+    
+    <!-- Header Section (Clean Title & Subtitle) -->
+    <header class="task-header text-center">
+      <h1 class="main-title">Front-end Frameworks</h1>
+      <p class="subtitle-text">Responsive Card Component & Grid Layout Implementation</p>
+      
+      <!-- Interactive Two Pills (1 and 2) -->
+      <div class="pills-wrapper" role="tablist">
+        <button class="pill-btn active" id="pill1" data-target="section1" role="tab" aria-selected="true">
+          <span class="pill-number">1</span>
+          <span class="pill-label">Card Component</span>
+        </button>
+        <button class="pill-btn" id="pill2" data-target="section2" role="tab" aria-selected="false">
+          <span class="pill-number">2</span>
+          <span class="pill-label">Responsive Grid</span>
+        </button>
+      </div>
+    </header>
+
+    <!-- Content Area -->
+    <div class="content-viewport">
+      
+      <!-- Section 1: Responsive Landscape Card Component (Bulma Framework) -->
+      <div id="section1" class="section-pane active">
+        <div class="card-wrapper">
+          <div class="card bulma-landscape-card">
+            
+            <!-- Left Side: Edge-to-Edge Team Photo -->
+            <div class="card-image-col">
+              <img src="cognifyz_team.png" alt="Cognifyz Technologies Team" class="team-full-img">
+            </div>
+            
+            <!-- Right Side: Cognifyz Company Information & CTA -->
+            <div class="card-content-col">
+              
+              <!-- Company Badge -->
+              <div class="company-badge-wrap">
+                <span class="company-badge">Cognifyz Technologies</span>
+              </div>
+              
+              <!-- Main Company Heading -->
+              <h2 class="company-heading">Transforming Ideas Into Intelligent Digital Solutions</h2>
+              
+              <!-- Company Description -->
+              <p class="company-description">
+                Cognifyz Technologies is a forward-thinking technology enterprise specializing in dynamic web solutions, 
+                artificial intelligence, and scalable enterprise software. With a relentless focus on digital innovation, 
+                Cognifyz empowers global businesses to modernise their operations and delivers cutting-edge digital experiences.
+              </p>
+
+              <!-- Company Key Focus Points -->
+              <div class="company-highlights">
+                <div class="highlight-item">
+                  <span class="highlight-bullet"></span>
+                  <span>Enterprise Web Architecture & Cloud Development</span>
+                </div>
+                <div class="highlight-item">
+                  <span class="highlight-bullet"></span>
+                  <span>AI, Machine Learning & Modern Data Intelligence</span>
+                </div>
+              </div>
+
+              <!-- Bottom Action: Explore Company Button -->
+              <div class="card-action-bottom">
+                <a href="https://cognifyz.com" target="_blank" rel="noopener noreferrer" class="explore-btn">
+                  <span>Explore Company</span>
+                  <svg class="explore-arrow" viewBox="0 0 20 20" fill="currentColor">
+                    <path fill-rule="evenodd" d="M10.293 3.293a1 1 0 011.414 0l6 6a1 1 0 010 1.414l-6 6a1 1 0 01-1.414-1.414L14.586 11H3a1 1 0 110-2h11.586l-4.293-4.293a1 1 0 010-1.414z" clip-rule="evenodd"/>
+                  </svg>
+                </a>
+              </div>
+
+            </div>
+
+          </div>
+        </div>
+      </div>
+
+      <!-- Section 2: Responsive Grid (Bootstrap Framework - 4 Horizontal Cards) -->
+      <div id="section2" class="section-pane">
+        <div class="grid-wrapper">
+          <div class="row g-4">
+            
+            <!-- Grid Card 1 -->
+            <div class="col-12 col-md-6 col-lg-3">
+              <div class="bootstrap-grid-card">
+                <div class="grid-img-wrap">
+                  <img src="grid_img1.jpg" alt="Cognifyz Intelligence" class="grid-card-img">
+                </div>
+                <div class="grid-card-body">
+                  <span class="grid-card-badge">Data Intelligence</span>
+                  <h3 class="grid-card-title">Where Data Meets Intelligence</h3>
+                  <p class="grid-card-desc">Pioneering data-driven insights and cognitive systems for global business transformation.</p>
+                </div>
+              </div>
+            </div>
+
+            <!-- Grid Card 2 -->
+            <div class="col-12 col-md-6 col-lg-3">
+              <div class="bootstrap-grid-card">
+                <div class="grid-img-wrap">
+                  <img src="grid_img2.jpg" alt="Cognifyz Innovation" class="grid-card-img">
+                </div>
+                <div class="grid-card-body">
+                  <span class="grid-card-badge">Engineering</span>
+                  <h3 class="grid-card-title">Tech Innovation & Culture</h3>
+                  <p class="grid-card-desc">Fostering high-performance technical teams to deliver scalable digital architectures.</p>
+                </div>
+              </div>
+            </div>
+
+            <!-- Grid Card 3 -->
+            <div class="col-12 col-md-6 col-lg-3">
+              <div class="bootstrap-grid-card">
+                <div class="grid-img-wrap">
+                  <img src="grid_img3.jpg" alt="Cognifyz Careers" class="grid-card-img">
+                </div>
+                <div class="grid-card-body">
+                  <span class="grid-card-badge">Talent Ecosystem</span>
+                  <h3 class="grid-card-title">Hiring Next-Gen Talent</h3>
+                  <p class="grid-card-desc">Empowering emerging engineering talent with industry-standard development practices.</p>
+                </div>
+              </div>
+            </div>
+
+            <!-- Grid Card 4 -->
+            <div class="col-12 col-md-6 col-lg-3">
+              <div class="bootstrap-grid-card">
+                <div class="grid-img-wrap">
+                  <img src="grid_img4.jpg" alt="Cognifyz Enterprise" class="grid-card-img">
+                </div>
+                <div class="grid-card-body">
+                  <span class="grid-card-badge">Global Hub</span>
+                  <h3 class="grid-card-title">Modern Digital Solutions</h3>
+                  <p class="grid-card-desc">Architecting robust cloud-native enterprise platforms across diverse tech domains.</p>
+                </div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

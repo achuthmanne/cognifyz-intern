@@ -1,9 +1,9 @@
-# Cognifyz Technologies - Web Development Internship
+﻿# Cognifyz Technologies - Web Development Internship
 
 Repository for the **Cognifyz Technologies Web Development Internship Program**.
 
 ## 📌 Overview
-This repository contains the completed tasks for **Level 1**, implementing modern, responsive, and interactive web features using **HTML5**, **CSS3**, and **Vanilla JavaScript**.
+This repository contains the completed tasks for **Level 1** and **Level 2**, implementing modern, responsive, and interactive web features using **HTML5**, **CSS3**, **Vanilla JavaScript**, and **Front-end Frameworks (Bulma & Bootstrap 5)**.
 
 ---
 
@@ -31,10 +31,28 @@ This repository contains the completed tasks for **Level 1**, implementing moder
 
 ---
 
+## 🚀 Level 2 Tasks Breakdown
+
+### 🔹 Task 1: Front-end Frameworks
+* **Path:** `Level 2/Task 1/`
+* **Features:**
+  * **Interactive Pill Switcher:** Minimal, clean segmented pill tabs to seamlessly toggle between Part 1 (Bulma Card Component) and Part 2 (Bootstrap Responsive Grid).
+  * **Part 1 — Responsive Card Component (Bulma Framework):**
+    * Flat landscape card layout with sharp edges and zero elevation.
+    * Edge-to-edge flush photo of the Cognifyz engineering cohort (`cognifyz_team.png`).
+    * Structured Cognifyz enterprise overview, key technical pillars (Enterprise Web Architecture & AI/Data Intelligence), and a sharp CTA button (`Explore Company`) linking directly to `https://cognifyz.com`.
+  * **Part 2 — Responsive Grid Layout (Bootstrap 5):**
+    * Multi-column responsive grid layout adapting across Desktop (4 horizontal columns), Tablet (2x2 grid), and Mobile (natural vertical stack).
+    * Incorporates 4 authentic high-resolution Cognifyz campus and team photos (`grid_img1.jpg` – `grid_img4.jpg`).
+    * Zero image cropping on mobile with fluid natural scaling, sharp card borders, and responsive typography.
+
+---
+
 ## 🛠️ Technologies Used
 * **HTML5:** Semantic document structure
-* **CSS3:** Flexbox, CSS Grid, Transitions, Responsive Design (Mobile-friendly)
-* **JavaScript (ES6):** DOM Manipulation, Event Listeners, Date API, State Management
+* **CSS3:** Flexbox, CSS Grid, Transitions, Media Queries, Responsive Design (Mobile-friendly)
+* **JavaScript (ES6):** DOM Manipulation, Event Listeners, Tab Switching Logic
+* **Front-end Frameworks:** Bulma CSS v0.9.4 & Bootstrap v5.3.3
 
 ---
 
