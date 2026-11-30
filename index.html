@@ -1,0 +1,572 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cognifyz Technologies - Web Development Internship Portfolio | Achuth Manne</title>
+  
+  <!-- Google Fonts: Outfit & Poppins -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@600;700;800&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+  
+  <style>
+    /* Reset & Base */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Poppins', sans-serif;
+      background-color: #f8fafc;
+      color: #0f172a;
+      line-height: 1.6;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    /* Top Header */
+    .portal-header {
+      width: 100%;
+      background-color: #ffffff;
+      border-bottom: 1px solid #e2e8f0;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
+
+    .header-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 16px 0;
+    }
+
+    .brand-logo-img {
+      height: 44px;
+      width: auto;
+      object-fit: contain;
+      display: block;
+    }
+
+    .header-actions {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .repo-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 9px 18px;
+      font-size: 13.5px;
+      font-weight: 600;
+      color: #0f172a;
+      background-color: #f1f5f9;
+      border: 1px solid #cbd5e1;
+      border-radius: 6px;
+      text-decoration: none;
+      transition: background-color 0.2s ease;
+    }
+
+    .repo-btn:hover {
+      background-color: #e2e8f0;
+    }
+
+    /* Hero Banner */
+    .portal-hero {
+      padding: 48px 0 36px;
+      text-align: center;
+    }
+
+    .hero-badge {
+      display: inline-block;
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 1.5px;
+      text-transform: uppercase;
+      background: linear-gradient(90deg, #c026d3 0%, #ec4899 50%, #ff7b25 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      margin-bottom: 8px;
+    }
+
+    .hero-title {
+      font-family: 'Outfit', sans-serif;
+      font-size: clamp(28px, 3.5vw, 42px);
+      font-weight: 800;
+      color: #0f172a;
+      line-height: 1.25;
+      margin-bottom: 12px;
+    }
+
+    .hero-subtitle {
+      font-size: 16px;
+      color: #475569;
+      max-width: 720px;
+      margin: 0 auto 24px;
+    }
+
+    .candidate-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 16px;
+      background: #ffffff;
+      border: 1px solid #e2e8f0;
+      border-radius: 30px;
+      padding: 8px 22px;
+      font-size: 13.5px;
+      color: #334155;
+    }
+
+    .candidate-pill strong {
+      color: #0f172a;
+    }
+
+    .status-dot {
+      display: inline-block;
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background-color: #10b981;
+    }
+
+    /* Main Content */
+    .main-portal {
+      flex: 1;
+      padding-bottom: 70px;
+    }
+
+    .level-section {
+      margin-bottom: 48px;
+    }
+
+    .level-header {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 20px;
+      padding-bottom: 10px;
+      border-bottom: 2px solid #e2e8f0;
+    }
+
+    .level-tag {
+      font-family: 'Outfit', sans-serif;
+      font-size: 14px;
+      font-weight: 700;
+      color: #ffffff;
+      padding: 4px 12px;
+      border-radius: 6px;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+    }
+
+    .level-tag.l1 { background: #3b82f6; }
+    .level-tag.l2 { background: #8b5cf6; }
+    .level-tag.l3 { background: linear-gradient(90deg, #c026d3 0%, #ec4899 50%, #ff7b25 100%); }
+
+    .level-heading {
+      font-family: 'Outfit', sans-serif;
+      font-size: 20px;
+      font-weight: 700;
+      color: #0f172a;
+    }
+
+    /* Tasks Grid */
+    .tasks-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 22px;
+    }
+
+    .task-card {
+      background: #ffffff;
+      border: 1px solid #e2e8f0;
+      border-radius: 12px;
+      padding: 24px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      transition: border-color 0.2s ease;
+    }
+
+    .task-card:hover {
+      border-color: #cbd5e1;
+    }
+
+    .task-top {
+      margin-bottom: 20px;
+    }
+
+    .task-num {
+      font-size: 11.5px;
+      font-weight: 700;
+      color: #64748b;
+      text-transform: uppercase;
+      letter-spacing: 0.8px;
+      margin-bottom: 6px;
+    }
+
+    .task-title {
+      font-family: 'Outfit', sans-serif;
+      font-size: 18.5px;
+      font-weight: 700;
+      color: #0f172a;
+      line-height: 1.3;
+      margin-bottom: 8px;
+    }
+
+    .task-desc {
+      font-size: 13.5px;
+      color: #475569;
+      line-height: 1.6;
+      margin-bottom: 14px;
+    }
+
+    .task-tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+    }
+
+    .tech-pill {
+      font-size: 11.5px;
+      font-weight: 500;
+      color: #475569;
+      background-color: #f1f5f9;
+      border: 1px solid #e2e8f0;
+      padding: 2px 8px;
+      border-radius: 4px;
+    }
+
+    /* Actions */
+    .task-actions {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      padding-top: 16px;
+      border-top: 1px solid #f1f5f9;
+    }
+
+    .btn-live {
+      flex: 1;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 10px 16px;
+      font-size: 13.5px;
+      font-weight: 600;
+      color: #ffffff;
+      background: #0f172a;
+      border: none;
+      border-radius: 6px;
+      text-decoration: none;
+      transition: background-color 0.2s ease;
+    }
+
+    .btn-live:hover {
+      background: #1e293b;
+    }
+
+    .btn-live.highlight {
+      background: linear-gradient(90deg, #c026d3 0%, #ec4899 50%, #ff7b25 100%);
+    }
+
+    .btn-code {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 10px 14px;
+      font-size: 13px;
+      font-weight: 500;
+      color: #475569;
+      background: #f8fafc;
+      border: 1px solid #e2e8f0;
+      border-radius: 6px;
+      text-decoration: none;
+      transition: border-color 0.2s ease, color 0.2s ease;
+    }
+
+    .btn-code:hover {
+      border-color: #cbd5e1;
+      color: #0f172a;
+    }
+
+    /* Footer */
+    .portal-footer {
+      background-color: #ffffff;
+      border-top: 1px solid #e2e8f0;
+      padding: 28px 0;
+      text-align: center;
+      font-size: 13px;
+      color: #64748b;
+    }
+
+    .footer-links {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 16px;
+      margin-top: 8px;
+    }
+
+    .footer-links a {
+      color: #475569;
+      text-decoration: none;
+      font-weight: 500;
+    }
+
+    .footer-links a:hover {
+      color: #c026d3;
+    }
+
+    @media (max-width: 768px) {
+      .tasks-grid {
+        grid-template-columns: 1fr;
+      }
+      .candidate-pill {
+        flex-direction: column;
+        gap: 6px;
+        border-radius: 12px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Top Header -->
+  <header class="portal-header">
+    <div class="container header-inner">
+      <img src="logo.png" alt="Cognifyz Technologies" class="brand-logo-img">
+      <div class="header-actions">
+        <a href="https://github.com/achuthmanne/cognifyz-intern" target="_blank" rel="noopener noreferrer" class="repo-btn">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path>
+          </svg>
+          <span>GitHub Repository</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Area -->
+  <section class="portal-hero">
+    <div class="container">
+      <span class="hero-badge">COGNIFYZ TECHNOLOGIES INTERNSHIP</span>
+      <h1 class="hero-title">Web Development Project Portal</h1>
+      <p class="hero-subtitle">
+        Centralized live deployment directory for all deliverables completed across Level 1, Level 2, and Level 3.
+      </p>
+      <div class="candidate-pill">
+        <span><span class="status-dot"></span> Candidate: <strong>Achuth Manne</strong></span>
+        <span>•</span>
+        <span>Role: <strong>Web Development Intern</strong></span>
+        <span>•</span>
+        <span>Batch: <strong>2026 Virtual Drive</strong></span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Main Tasks Directory -->
+  <main class="main-portal">
+    <div class="container">
+
+      <!-- ================= LEVEL 1 ================= -->
+      <section class="level-section">
+        <div class="level-header">
+          <span class="level-tag l1">Level 1</span>
+          <h2 class="level-heading">HTML, CSS & JavaScript Fundamentals</h2>
+        </div>
+
+        <div class="tasks-grid">
+          <!-- Level 1 - Task 1 -->
+          <div class="task-card">
+            <div class="task-top">
+              <span class="task-num">Task 1</span>
+              <h3 class="task-title">HTML & CSS Webpage Design</h3>
+              <p class="task-desc">
+                Full-width modern navbar, responsive banner image with Cognifyz logo, introductory overview, and a single input email form with instant JS feedback.
+              </p>
+              <div class="task-tags">
+                <span class="tech-pill">HTML5</span>
+                <span class="tech-pill">CSS3</span>
+                <span class="tech-pill">Flexbox</span>
+                <span class="tech-pill">Form Validation</span>
+              </div>
+            </div>
+            <div class="task-actions">
+              <a href="Level 1/Task 1/" class="btn-live">
+                <span>🚀 Launch Task 1 Live</span>
+              </a>
+              <a href="https://github.com/achuthmanne/cognifyz-intern/tree/main/Level%201/Task%201" target="_blank" rel="noopener noreferrer" class="btn-code">Code</a>
+            </div>
+          </div>
+
+          <!-- Level 1 - Task 2 -->
+          <div class="task-card">
+            <div class="task-top">
+              <span class="task-num">Task 2</span>
+              <h3 class="task-title">JavaScript Interactivity</h3>
+              <p class="task-desc">
+                Multi-step horizontal card slider with dynamic dot indicators featuring 3-color cyclic button, 24-hour time-based greeting alert, and basic addition calculator.
+              </p>
+              <div class="task-tags">
+                <span class="tech-pill">Vanilla JS</span>
+                <span class="tech-pill">Slider Carousel</span>
+                <span class="tech-pill">DOM Events</span>
+                <span class="tech-pill">Time-Based Logic</span>
+              </div>
+            </div>
+            <div class="task-actions">
+              <a href="Level 1/Task 2/" class="btn-live">
+                <span>🚀 Launch Task 2 Live</span>
+              </a>
+              <a href="https://github.com/achuthmanne/cognifyz-intern/tree/main/Level%201/Task%202" target="_blank" rel="noopener noreferrer" class="btn-code">Code</a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= LEVEL 2 ================= -->
+      <section class="level-section">
+        <div class="level-header">
+          <span class="level-tag l2">Level 2</span>
+          <h2 class="level-heading">Front-end Frameworks & Responsive Design</h2>
+        </div>
+
+        <div class="tasks-grid">
+          <!-- Level 2 - Task 1 -->
+          <div class="task-card">
+            <div class="task-top">
+              <span class="task-num">Task 1</span>
+              <h3 class="task-title">Front-end Frameworks</h3>
+              <p class="task-desc">
+                Minimal pill tab switcher toggling between Bulma CSS landscape team card component and Bootstrap 5 responsive 4-column photo grid layout.
+              </p>
+              <div class="task-tags">
+                <span class="tech-pill">Bulma CSS</span>
+                <span class="tech-pill">Bootstrap 5</span>
+                <span class="tech-pill">Responsive Grid</span>
+                <span class="tech-pill">Component Design</span>
+              </div>
+            </div>
+            <div class="task-actions">
+              <a href="Level 2/Task 1/" class="btn-live">
+                <span>🚀 Launch Task 1 Live</span>
+              </a>
+              <a href="https://github.com/achuthmanne/cognifyz-intern/tree/main/Level%202/Task%201" target="_blank" rel="noopener noreferrer" class="btn-code">Code</a>
+            </div>
+          </div>
+
+          <!-- Level 2 - Task 2 -->
+          <div class="task-card">
+            <div class="task-top">
+              <span class="task-num">Task 2</span>
+              <h3 class="task-title">Responsive Design & Mobile Navigation</h3>
+              <p class="task-desc">
+                Media query-driven layout with dynamic auto-switching top banner, floating navbar, animated 3-bar hamburger drawer menu, and tech developer illustration hero.
+              </p>
+              <div class="task-tags">
+                <span class="tech-pill">CSS Media Queries</span>
+                <span class="tech-pill">Hamburger Menu</span>
+                <span class="tech-pill">Mobile-First</span>
+                <span class="tech-pill">Drawer Nav</span>
+              </div>
+            </div>
+            <div class="task-actions">
+              <a href="Level 2/Task 2/" class="btn-live">
+                <span>🚀 Launch Task 2 Live</span>
+              </a>
+              <a href="https://github.com/achuthmanne/cognifyz-intern/tree/main/Level%202/Task%202" target="_blank" rel="noopener noreferrer" class="btn-code">Code</a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= LEVEL 3 ================= -->
+      <section class="level-section">
+        <div class="level-header">
+          <span class="level-tag l3">Level 3</span>
+          <h2 class="level-heading">Advanced Interactive Engineering & Enterprise Portal</h2>
+        </div>
+
+        <div class="tasks-grid">
+          <!-- Level 3 - Task 1 -->
+          <div class="task-card">
+            <div class="task-top">
+              <span class="task-num">Task 1</span>
+              <h3 class="task-title">Image Gallery & Auto Slideshow</h3>
+              <p class="task-desc">
+                Interactive pill switcher toggling between a click-to-enlarge Lightbox Image Gallery and an automated 3-second Carousel Slideshow with play/pause and indicator dots.
+              </p>
+              <div class="task-tags">
+                <span class="tech-pill">Lightbox Modal</span>
+                <span class="tech-pill">Auto Carousel</span>
+                <span class="tech-pill">Play/Pause Control</span>
+                <span class="tech-pill">Vanilla JS</span>
+              </div>
+            </div>
+            <div class="task-actions">
+              <a href="Level 3/Task 1/" class="btn-live">
+                <span>🚀 Launch Task 1 Live</span>
+              </a>
+              <a href="https://github.com/achuthmanne/cognifyz-intern/tree/main/Level%203/Task%201" target="_blank" rel="noopener noreferrer" class="btn-code">Code</a>
+            </div>
+          </div>
+
+          <!-- Level 3 - Task 2 -->
+          <div class="task-card">
+            <div class="task-top">
+              <span class="task-num">Task 2</span>
+              <h3 class="task-title">Web Developer Internship Landing Page</h3>
+              <p class="task-desc">
+                Full-scale enterprise portal based on Slides 11 & 12: Ribbon badge hero, 4 balanced benefit cards, 6 skills, cursive dark CTA card, contact footer, live search modal, and live Apply Now form modal.
+              </p>
+              <div class="task-tags">
+                <span class="tech-pill">Enterprise Portal</span>
+                <span class="tech-pill">Live Search Modal</span>
+                <span class="tech-pill">Apply Now Form</span>
+                <span class="tech-pill">Strictly Flat</span>
+              </div>
+            </div>
+            <div class="task-actions">
+              <a href="Level 3/Task 2/" class="btn-live highlight">
+                <span>⭐ Launch Task 2 Live</span>
+              </a>
+              <a href="https://github.com/achuthmanne/cognifyz-intern/tree/main/Level%203/Task%202" target="_blank" rel="noopener noreferrer" class="btn-code">Code</a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+    </div>
+  </main>
+
+  <!-- Portal Footer -->
+  <footer class="portal-footer">
+    <div class="container">
+      <p>&copy; 2026 Cognifyz Technologies Web Development Internship. All deliverables completed by Achuth Manne.</p>
+      <div class="footer-links">
+        <a href="https://github.com/achuthmanne/cognifyz-intern" target="_blank" rel="noopener noreferrer">GitHub Repository</a>
+        <span>•</span>
+        <a href="https://www.linkedin.com/company/108431095/" target="_blank" rel="noopener noreferrer">Cognifyz LinkedIn</a>
+        <span>•</span>
+        <a href="https://www.cognifyz.com" target="_blank" rel="noopener noreferrer">Official Website</a>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
