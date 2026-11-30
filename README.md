@@ -3,7 +3,7 @@
 Repository for the **Cognifyz Technologies Web Development Internship Program**.
 
 ## 📌 Overview
-This repository contains the completed tasks for **Level 1** and **Level 2**, implementing modern, responsive, and interactive web features using **HTML5**, **CSS3**, **Vanilla JavaScript**, and **Front-end Frameworks (Bulma & Bootstrap 5)**.
+This repository contains the completed tasks for **Level 1**, **Level 2**, and **Level 3**, implementing modern, responsive, and interactive web features using **HTML5**, **CSS3**, **Vanilla JavaScript**, and **Front-end Frameworks (Bulma & Bootstrap 5)**, strictly adhering to official Cognifyz branding, colors, and technical specifications.
 
 ---
 
@@ -66,16 +66,45 @@ This repository contains the completed tasks for **Level 1** and **Level 2**, im
 
 ---
 
+## 🚀 Level 3 Tasks Breakdown
+
+### 🔹 Task 1: Image Manipulation Tasks (Gallery & Auto Slideshow)
+* **Path:** `Level 3/Task 1/`
+* **Features:**
+  * **Interactive Pill Switcher:** Minimalist segmented pill control toggling seamlessly between **Image Gallery** and **Image Slideshow**.
+  * **Part 1 — Interactive Image Gallery (Lightbox Modal):**
+    * Responsive multi-column thumbnail grid with 4 official Cognifyz internship drive posters.
+    * Click-to-enlarge full-screen lightbox modal with high-resolution preview and close controls.
+  * **Part 2 — Image Slideshow (Auto Carousel):**
+    * Automated slideshow cycling through slides every 3 seconds with smooth fade transitions.
+    * Manual interactive controls: Vector `Previous` / `Next` arrows, `Play / Pause` toggle button, and active slide indicator dots.
+    * Pause-on-hover functionality to improve user experience and accessibility.
+
+### 🔹 Task 2: Web Developer Internship Landing Page
+* **Path:** `Level 3/Task 2/`
+* **Features:**
+  * **Slide 11 & 12 Compliance:** Comprehensive landing page designed for *"Web Developer Internship Opportunities at Cognifyz Technologies"*, adhering strictly to official internship requirements.
+  * **A. Top Navigation Header:** Full-width modern header featuring the official Cognifyz Technologies logo, search modal trigger, and a signature colorful gradient *"Apply Now for Internship"* button.
+  * **B. Hero Section (Vertically Centered):** Compact Orbitron ribbon badge (`COGNIFYZ INTERNSHIP DRIVE`), Outfit display headline with gradient brand accent, 1-Month Program Overview, and 3 quick-info items (Duration, Mode, Domain) with gradient icons.
+  * **C. Key Highlights & Benefits Section:** 4 balanced, flat benefit cards (~5 lines each) detailing *Real-World Experience*, *Practical Live Projects*, *Expert Mentorship*, and *Verified Certificate & LOR*.
+  * **D. Desired Qualifications & Skills Section:** 6 clean flat tech stack cards covering *HTML5 Fundamentals*, *CSS3 & Responsive Design*, *JavaScript (ES6+)*, *Git & Version Control*, *Eligible Coursework*, and *Learning & Innovation*.
+  * **E. Call-to-Action (CTA) Section:** High-contrast dark tech card (`#0f172a`) with an artistic cursive display headline (`'Kaushan Script'`), motivating copy, dual action buttons (*"Apply Now"* & *"Learn More"*), and micro-trust badges.
+  * **F. Official Cognifyz Contact Footer:** 4-column corporate footer featuring official Slide 12 contact details (Email: `info@cognifyz.com`, Website: `www.cognifyz.com`, Location: Nagpur, Maharashtra, India), verified LinkedIn profile (`https://www.linkedin.com/company/108431095/`), single-line support hours (`Mon – Sat: 10:00 AM – 6:00 PM IST`), and legal links.
+  * **G. Interactive Search Modal Overlay:** Center-aligned spotlight search featuring a borderless input with a blinking pink theme caret (`caret-color: #ec4899;`), horizontal theme gradient underline, cross close symbol (`✕`), and 5 quick navigation topics with live real-time filtering and smooth auto-scrolling.
+  * **H. Interactive "Apply Now" Application Form Modal:** Center-aligned popup form with real-time input validation (Name, Email, Phone, College/Degree, Portfolio), dynamic error alerts, and a personalized success confirmation card state.
+  * **I. Strict Design Standards:** Zero shadow, zero elevation, zero glow; signature non-blue theme gradient (`linear-gradient(90deg, #c026d3 0%, #ec4899 50%, #ff7b25 100%)`); uniform `130px` section gap.
+
+---
+
 ## 🛠️ Technologies Used
-* **HTML5:** Semantic document structure
-* **CSS3:** Flexbox, CSS Grid, Transitions, Media Queries, Responsive Design (Mobile-first)
-* **JavaScript (ES6):** DOM Manipulation, Event Listeners, Slider & Mobile Menu Logic
+* **HTML5:** Semantic document structure, accessible forms, vector SVG icons
+* **CSS3:** Flexbox, CSS Grid, Transitions, Media Queries, Custom Properties, Responsive Mobile-First Design
+* **JavaScript (ES6+):** DOM Manipulation, Event Listeners, Live Search Filtering, Form Validation, Modal Logic, Auto Slideshow Carousel
 * **Front-end Frameworks:** Bulma CSS v0.9.4 & Bootstrap v5.3.3
+* **Typography:** Google Fonts (`Outfit`, `Orbitron`, `Poppins`, `Kaushan Script`)
 
 ---
 
 ## 👨‍💻 Author
 * **Achuth Manne**
 * [GitHub Profile](https://github.com/achuthmanne)
-
-
