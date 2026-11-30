@@ -12,13 +12,20 @@
 </head>
 <body>
 
-  <!-- 1. Navigation Bar (Full Width, Flat, 3 Links) -->
+  <!-- 1. Navigation Bar (Full Width, Flat, 3 Links, Responsive Mobile Menu) -->
   <header class="navbar-header">
     <nav class="navbar">
       <!-- Left: Cognifyz Logo -->
-      <a href="#" class="nav-logo">
+      <a href="#" class="nav-logo" aria-label="Cognifyz Home">
         <img src="logo.png" alt="Cognifyz Technologies">
       </a>
+
+      <!-- Mobile Hamburger Toggle Button -->
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation menu" aria-expanded="false">
+        <span class="hamburger-bar"></span>
+        <span class="hamburger-bar"></span>
+        <span class="hamburger-bar"></span>
+      </button>
 
       <!-- Right: Navigation Menu -->
       <ul class="nav-menu" id="navMenu">
