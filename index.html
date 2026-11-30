@@ -258,17 +258,12 @@
 
     .level-header-bar {
       display: flex;
-      align-items: center;
-      justify-content: space-between;
-      margin-bottom: 18px;
-      padding-bottom: 10px;
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 6px;
+      margin-bottom: 20px;
+      padding-bottom: 12px;
       border-bottom: 1px solid var(--border-light);
-    }
-
-    .level-title-wrap {
-      display: flex;
-      align-items: center;
-      gap: 10px;
     }
 
     .level-pill-badge {
@@ -280,6 +275,7 @@
       padding: 3px 10px;
       border-radius: var(--radius-sm);
       color: #ffffff;
+      flex-shrink: 0;
     }
 
     .level-pill-badge.l1 { background: #2563eb; }
@@ -292,16 +288,8 @@
       font-weight: 700;
       letter-spacing: -0.01em;
       color: var(--text-primary);
-    }
-
-    .level-count-badge {
-      font-size: 12px;
-      font-weight: 600;
-      color: var(--text-muted);
-      background: var(--bg-surface);
-      border: 1px solid var(--border-light);
-      padding: 2px 10px;
-      border-radius: var(--radius-pill);
+      margin: 0;
+      line-height: 1.3;
     }
 
     /* Tasks Cards Grid */
@@ -498,11 +486,6 @@
       padding: 18px 24px;
       background: var(--bg-surface);
       border-bottom: 1px solid var(--border-light);
-      display: flex;
-      flex-wrap: wrap;
-      align-items: center;
-      justify-content: space-between;
-      gap: 12px;
     }
 
     .sheet-title-group h3 {
@@ -516,25 +499,6 @@
       font-size: 12.5px;
       color: var(--text-muted);
       margin-top: 2px;
-    }
-
-    .btn-copy-table {
-      display: inline-flex;
-      align-items: center;
-      gap: 7px;
-      padding: 8px 14px;
-      background: var(--text-primary);
-      color: #ffffff;
-      border: none;
-      border-radius: var(--radius-sm);
-      font-size: 12px;
-      font-weight: 600;
-      cursor: pointer;
-      transition: background-color 0.2s ease;
-    }
-
-    .btn-copy-table:hover {
-      background: #1e293b;
     }
 
     .sheet-table-wrap {
@@ -641,20 +605,32 @@
 
     .footer-links {
       display: flex;
+      flex-wrap: wrap;
       align-items: center;
       justify-content: center;
-      gap: 16px;
+      gap: 10px;
     }
 
     .footer-links a {
+      font-size: 12.5px;
+      font-weight: 500;
+      padding: 6px 16px;
+      background: var(--bg-subtle);
+      border: 1px solid var(--border-light);
+      border-radius: var(--radius-pill);
       color: var(--text-secondary);
       text-decoration: none;
-      font-weight: 500;
-      transition: color 0.15s ease;
+      display: inline-flex;
+      align-items: center;
+      transition: all 0.2s ease;
     }
 
     .footer-links a:hover {
-      color: var(--blue-accent);
+      background: #ffffff;
+      border-color: var(--border-medium);
+      color: var(--text-primary);
+      transform: translateY(-1px);
+      box-shadow: 0 2px 4px rgba(0, 0, 0, 0.04);
     }
 
     /* Toast Notification */
@@ -807,16 +783,18 @@
       }
 
       .level-header-bar {
-        margin-bottom: 12px;
+        gap: 5px;
+        margin-bottom: 14px;
         padding-bottom: 8px;
       }
 
       .level-name {
-        font-size: 16px;
+        font-size: 15px;
+        line-height: 1.3;
       }
 
       .level-pill-badge {
-        font-size: 10.5px;
+        font-size: 10px;
         padding: 2px 8px;
       }
 
@@ -883,10 +861,7 @@
       }
 
       .sheet-header {
-        padding: 14px;
-        flex-direction: column;
-        align-items: stretch;
-        gap: 10px;
+        padding: 14px 16px;
       }
 
       .sheet-title-group h3 {
@@ -895,13 +870,6 @@
 
       .sheet-title-group p {
         font-size: 11.5px;
-      }
-
-      .btn-copy-table {
-        width: 100%;
-        justify-content: center;
-        padding: 9px 12px;
-        font-size: 12px;
       }
 
       /* Convert Table Rows into Mobile Cards */
@@ -985,10 +953,6 @@
         align-items: center;
         gap: 8px;
         width: 100%;
-      }
-
-      .footer-links span {
-        display: none; /* Hide separator dot on phone */
       }
 
       .footer-links a {
@@ -1081,11 +1045,8 @@
       <!-- ================= LEVEL 1 ================= -->
       <section class="level-block" id="level-1-section">
         <div class="level-header-bar">
-          <div class="level-title-wrap">
-            <span class="level-pill-badge l1">Level 1</span>
-            <h2 class="level-name">HTML, CSS & JavaScript Fundamentals</h2>
-          </div>
-          <span class="level-count-badge">2 Tasks</span>
+          <span class="level-pill-badge l1">Level 1</span>
+          <h2 class="level-name">HTML, CSS & JavaScript Fundamentals</h2>
         </div>
 
         <div class="tasks-grid">
@@ -1180,11 +1141,8 @@
       <!-- ================= LEVEL 2 ================= -->
       <section class="level-block" id="level-2-section">
         <div class="level-header-bar">
-          <div class="level-title-wrap">
-            <span class="level-pill-badge l2">Level 2</span>
-            <h2 class="level-name">Front-End Frameworks & Responsive Design</h2>
-          </div>
-          <span class="level-count-badge">2 Tasks</span>
+          <span class="level-pill-badge l2">Level 2</span>
+          <h2 class="level-name">Front-End Frameworks & Responsive Design</h2>
         </div>
 
         <div class="tasks-grid">
@@ -1279,11 +1237,8 @@
       <!-- ================= LEVEL 3 ================= -->
       <section class="level-block" id="level-3-section">
         <div class="level-header-bar">
-          <div class="level-title-wrap">
-            <span class="level-pill-badge l3">Level 3</span>
-            <h2 class="level-name">Advanced Interactive Engineering & Landing Page</h2>
-          </div>
-          <span class="level-count-badge">2 Tasks</span>
+          <span class="level-pill-badge l3">Level 3</span>
+          <h2 class="level-name">Advanced Interactive Engineering & Landing Page</h2>
         </div>
 
         <div class="tasks-grid">
@@ -1382,13 +1337,6 @@
             <h3>Cognifyz Internship Submission Cheatsheet</h3>
             <p>Direct copy-pasteable URLs for your internship task submission form or spreadsheet.</p>
           </div>
-          <button class="btn-copy-table" id="btnCopyTableLinks">
-            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-              <rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect>
-              <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
-            </svg>
-            <span>Copy Full Table</span>
-          </button>
         </div>
 
         <div class="sheet-table-wrap">
@@ -1474,9 +1422,7 @@
       <p>&copy; 2026 Cognifyz Technologies Web Development Internship. All deliverables engineered by <strong>Achuth Manne</strong>.</p>
       <div class="footer-links">
         <a href="https://github.com/achuthmanne/cognifyz-intern" target="_blank" rel="noopener noreferrer">GitHub Repository</a>
-        <span>•</span>
         <a href="https://www.linkedin.com/company/108431095/" target="_blank" rel="noopener noreferrer">Cognifyz LinkedIn</a>
-        <span>•</span>
         <a href="https://www.cognifyz.com" target="_blank" rel="noopener noreferrer">Cognifyz Official</a>
       </div>
     </div>
@@ -1539,25 +1485,6 @@
           });
         });
       });
-
-      // Copy Full Table Action
-      const allUrlsText = `Cognifyz Technologies Web Development Internship - Deliverables:
-Master Hub: https://achuthmanne.github.io/cognifyz-intern/
-Level 1 - Task 1: https://achuthmanne.github.io/cognifyz-intern/Level%201/Task%201/
-Level 1 - Task 2: https://achuthmanne.github.io/cognifyz-intern/Level%201/Task%202/
-Level 2 - Task 1: https://achuthmanne.github.io/cognifyz-intern/Level%202/Task%201/
-Level 2 - Task 2: https://achuthmanne.github.io/cognifyz-intern/Level%202/Task%202/
-Level 3 - Task 1: https://achuthmanne.github.io/cognifyz-intern/Level%203/Task%201/
-Level 3 - Task 2: https://achuthmanne.github.io/cognifyz-intern/Level%203/Task%202/`;
-
-      const btnCopyTable = document.getElementById('btnCopyTableLinks');
-      if (btnCopyTable) {
-        btnCopyTable.addEventListener('click', () => {
-          navigator.clipboard.writeText(allUrlsText).then(() => {
-            showToast('All links copied to clipboard!');
-          });
-        });
-      }
     });
   </script>
 </body>
