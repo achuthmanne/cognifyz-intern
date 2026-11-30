@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cognifyz Technologies - Level 3 Task 1</title>
+  <!-- Google Fonts: Poppins -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <main class="page-wrapper">
+    <!-- 1. Only Main Title -->
+    <header class="page-header">
+      <h1 class="main-title">Image Manipulation Tasks</h1>
+      
+      <!-- 2. Neat Switching Pill -->
+      <div class="pill-container">
+        <button class="pill-btn active" id="pillGallery">Image Gallery</button>
+        <button class="pill-btn" id="pillSlideshow">Image Slideshow</button>
+      </div>
+    </header>
+
+    <!-- 3. Content Area -->
+    <section class="content-area" id="contentArea">
+      
+      <!-- View 1: Image Gallery -->
+      <div class="gallery-view" id="galleryView">
+        <div class="gallery-grid">
+          
+          <div class="thumbnail-card" data-full="images/img1.jpg">
+            <img src="images/img1.jpg" alt="Cognifyz Internship Mega Drive 2026">
+          </div>
+
+          <div class="thumbnail-card" data-full="images/img2.jpg">
+            <img src="images/img2.jpg" alt="Cognifyz Internship Portal 2026">
+          </div>
+
+          <div class="thumbnail-card" data-full="images/img3.jpg">
+            <img src="images/img3.jpg" alt="Cognifyz Data Science Internship Program 2026">
+          </div>
+
+          <div class="thumbnail-card" data-full="images/img4.jpg">
+            <img src="images/img4.jpg" alt="Cognifyz Diwali Internship Program 2026">
+          </div>
+
+        </div>
+      </div>
+
+      <!-- View 2: Image Slideshow (Auto-transitioning, No Names, Perfect Fit) -->
+      <div class="slideshow-view" id="slideshowView" style="display: none;">
+        <div class="slideshow-container" id="slideshowContainer">
+          
+          <div class="slides-track" id="slidesTrack">
+            <!-- Slide 1 -->
+            <div class="slide">
+              <img src="images/img1.jpg" alt="Cognifyz Banner 1">
+            </div>
+            <!-- Slide 2 -->
+            <div class="slide">
+              <img src="images/img2.jpg" alt="Cognifyz Banner 2">
+            </div>
+            <!-- Slide 3 -->
+            <div class="slide">
+              <img src="images/img3.jpg" alt="Cognifyz Banner 3">
+            </div>
+            <!-- Slide 4 -->
+            <div class="slide">
+              <img src="images/img4.jpg" alt="Cognifyz Banner 4">
+            </div>
+          </div>
+
+          <!-- Sharp Arrow Navigation Controls -->
+          <button class="slide-nav-btn slide-prev-btn" id="slidePrevBtn" aria-label="Previous Slide">
+            <svg class="sharp-arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+              <line x1="19" y1="12" x2="5" y2="12"></line>
+              <polyline points="12 5 5 12 12 19"></polyline>
+            </svg>
+          </button>
+          
+          <button class="slide-nav-btn slide-next-btn" id="slideNextBtn" aria-label="Next Slide">
+            <svg class="sharp-arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+              <line x1="5" y1="12" x2="19" y2="12"></line>
+              <polyline points="12 5 19 12 12 19"></polyline>
+            </svg>
+          </button>
+        </div>
+
+        <!-- Slide Indicators -->
+        <div class="slideshow-indicators" id="slideshowIndicators">
+          <span class="slide-dot active" data-slide="0"></span>
+          <span class="slide-dot" data-slide="1"></span>
+          <span class="slide-dot" data-slide="2"></span>
+          <span class="slide-dot" data-slide="3"></span>
+        </div>
+      </div>
+
+    </section>
+
+    <!-- Enlarged Image Lightbox Modal with Fixed Uniform Size Wrapper -->
+    <div class="lightbox-modal" id="lightboxModal">
+      <div class="lightbox-backdrop" id="lightboxBackdrop"></div>
+      <div class="lightbox-content">
+        <button class="lightbox-close-btn" id="lightboxClose" aria-label="Close enlarged view">&times;</button>
+        <div class="lightbox-image-wrapper">
+          <img src="" alt="Enlarged View" id="lightboxImg">
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
