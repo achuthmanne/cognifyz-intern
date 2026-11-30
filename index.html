@@ -21,7 +21,7 @@
       --font-body: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
       --font-heading: 'Outfit', sans-serif;
       
-      /* Brand Palette */
+      /* Modern Electric Gradient Accent */
       --brand-blue: #2563eb;
       --brand-indigo: #7c3aed;
       --brand-cyan: #06b6d4;
@@ -48,16 +48,12 @@
       --success-text: #047857;
 
       --blue-accent: #2563eb;
-      --blue-bg: #eff6ff;
       --purple-accent: #7c3aed;
-      --purple-bg: #f5f3ff;
-      --pink-accent: #db2777;
-      --pink-bg: #fdf2f8;
       
       /* Radius */
       --radius-sm: 6px;
       --radius-md: 10px;
-      --radius-lg: 16px;
+      --radius-lg: 14px;
       --radius-pill: 9999px;
     }
 
@@ -86,19 +82,19 @@
 
     .container {
       width: 100%;
-      max-width: 1240px;
+      max-width: 1200px;
       margin: 0 auto;
       padding: 0 24px;
     }
 
     /* ==========================================================================
-       HEADER & NAVIGATION
+       HEADER & NAVIGATION (Strictly Logo + GitHub Button)
        ========================================================================== */
     .portal-header {
       position: sticky;
       top: 0;
       z-index: 1000;
-      background: rgba(255, 255, 255, 0.95);
+      background: rgba(255, 255, 255, 0.96);
       backdrop-filter: blur(12px);
       -webkit-backdrop-filter: blur(12px);
       border-bottom: 1px solid var(--border-light);
@@ -114,86 +110,14 @@
     .brand-group {
       display: flex;
       align-items: center;
-      gap: 16px;
       text-decoration: none;
     }
 
     .brand-logo-img {
-      height: 42px;
+      height: 40px;
       width: auto;
       object-fit: contain;
       display: block;
-    }
-
-    .brand-divider {
-      width: 1px;
-      height: 24px;
-      background-color: var(--border-medium);
-    }
-
-    .brand-text-block {
-      display: flex;
-      flex-direction: column;
-    }
-
-    .brand-title {
-      font-family: var(--font-heading);
-      font-size: 15px;
-      font-weight: 700;
-      color: var(--text-primary);
-      line-height: 1.2;
-      letter-spacing: -0.2px;
-    }
-
-    .brand-tag {
-      font-size: 11.5px;
-      font-weight: 600;
-      color: var(--brand-pink);
-      letter-spacing: 0.5px;
-      text-transform: uppercase;
-    }
-
-    .header-actions {
-      display: flex;
-      align-items: center;
-      gap: 12px;
-    }
-
-    .live-status-pill {
-      display: inline-flex;
-      align-items: center;
-      gap: 8px;
-      padding: 6px 14px;
-      background: var(--success-bg);
-      border: 1px solid var(--success-border);
-      border-radius: var(--radius-pill);
-      font-size: 12.5px;
-      font-weight: 600;
-      color: var(--success-text);
-    }
-
-    .status-dot-pulse {
-      width: 8px;
-      height: 8px;
-      border-radius: 50%;
-      background-color: var(--success-green);
-      box-shadow: 0 0 0 0 rgba(16, 185, 129, 0.7);
-      animation: pulseGreen 2s infinite;
-    }
-
-    @keyframes pulseGreen {
-      0% {
-        transform: scale(0.95);
-        box-shadow: 0 0 0 0 rgba(16, 185, 129, 0.7);
-      }
-      70% {
-        transform: scale(1);
-        box-shadow: 0 0 0 6px rgba(16, 185, 129, 0);
-      }
-      100% {
-        transform: scale(0.95);
-        box-shadow: 0 0 0 0 rgba(16, 185, 129, 0);
-      }
     }
 
     .github-link-btn {
@@ -220,59 +144,35 @@
        HERO SHOWCASE SECTION
        ========================================================================== */
     .portal-hero {
-      padding: 52px 0 40px;
+      padding: 48px 0 36px;
       background: #ffffff;
       border-bottom: 1px solid var(--border-light);
       text-align: center;
     }
 
-    .hero-badge-pill {
-      display: inline-flex;
-      align-items: center;
-      gap: 8px;
-      background: var(--bg-surface);
-      border: 1px solid var(--border-light);
-      padding: 6px 18px;
-      border-radius: var(--radius-pill);
-      margin-bottom: 18px;
-    }
-
-    .badge-icon {
-      font-size: 14px;
-    }
-
-    .badge-text {
-      font-size: 12px;
-      font-weight: 700;
-      letter-spacing: 1px;
-      text-transform: uppercase;
-      background: var(--brand-gradient);
-      -webkit-background-clip: text;
-      -webkit-text-fill-color: transparent;
-    }
-
     .hero-title {
       font-family: var(--font-heading);
-      font-size: clamp(32px, 4vw, 48px);
+      font-size: clamp(32px, 4vw, 46px);
       font-weight: 800;
       color: var(--text-primary);
       line-height: 1.2;
-      letter-spacing: -0.8px;
-      margin-bottom: 14px;
+      letter-spacing: -0.6px;
+      margin-bottom: 12px;
     }
 
     .hero-title .highlight-text {
       background: var(--brand-gradient);
       -webkit-background-clip: text;
       -webkit-text-fill-color: transparent;
+      display: inline-block;
     }
 
     .hero-subtitle {
-      font-size: 16.5px;
+      font-size: 16px;
       color: var(--text-secondary);
-      max-width: 780px;
-      margin: 0 auto 28px;
-      line-height: 1.65;
+      max-width: 720px;
+      margin: 0 auto 24px;
+      line-height: 1.6;
     }
 
     /* Candidate Metadata Bar */
@@ -284,10 +184,10 @@
       gap: 16px;
       background: var(--bg-surface);
       border: 1px solid var(--border-medium);
-      padding: 10px 24px;
+      padding: 8px 22px;
       border-radius: var(--radius-pill);
-      margin-bottom: 40px;
-      font-size: 13.5px;
+      margin-bottom: 36px;
+      font-size: 13px;
       color: var(--text-secondary);
     }
 
@@ -303,8 +203,8 @@
     .metrics-grid {
       display: grid;
       grid-template-columns: repeat(4, 1fr);
-      gap: 18px;
-      max-width: 1040px;
+      gap: 16px;
+      max-width: 980px;
       margin: 0 auto;
     }
 
@@ -312,7 +212,7 @@
       background: var(--bg-surface);
       border: 1px solid var(--border-light);
       border-radius: var(--radius-md);
-      padding: 20px 16px;
+      padding: 18px 14px;
       text-align: center;
       transition: border-color 0.2s ease;
     }
@@ -323,21 +223,15 @@
 
     .metric-number {
       font-family: var(--font-heading);
-      font-size: 32px;
+      font-size: 30px;
       font-weight: 800;
       color: var(--text-primary);
       line-height: 1;
       margin-bottom: 6px;
     }
 
-    .metric-card.gradient-metric .metric-number {
-      background: var(--brand-gradient);
-      -webkit-background-clip: text;
-      -webkit-text-fill-color: transparent;
-    }
-
     .metric-label {
-      font-size: 12.5px;
+      font-size: 12px;
       font-weight: 600;
       color: var(--text-muted);
       text-transform: uppercase;
@@ -345,158 +239,39 @@
     }
 
     /* ==========================================================================
-       TOOLBAR: SEARCH, FILTER & QUICK COPY
-       ========================================================================== */
-    .portal-toolbar-section {
-      padding: 32px 0 24px;
-    }
-
-    .toolbar-wrapper {
-      background: var(--bg-surface);
-      border: 1px solid var(--border-light);
-      border-radius: var(--radius-lg);
-      padding: 18px 22px;
-      display: flex;
-      flex-wrap: wrap;
-      align-items: center;
-      justify-content: space-between;
-      gap: 16px;
-    }
-
-    .search-box-container {
-      flex: 1;
-      min-width: 280px;
-      position: relative;
-    }
-
-    .search-icon-svg {
-      position: absolute;
-      left: 14px;
-      top: 50%;
-      transform: translateY(-50%);
-      color: var(--text-light);
-      pointer-events: none;
-    }
-
-    .search-input {
-      width: 100%;
-      padding: 10px 16px 10px 42px;
-      background: var(--bg-main);
-      border: 1px solid var(--border-light);
-      border-radius: var(--radius-sm);
-      font-family: var(--font-body);
-      font-size: 13.5px;
-      color: var(--text-primary);
-      outline: none;
-      transition: all 0.2s ease;
-    }
-
-    .search-input:focus {
-      background: #ffffff;
-      border-color: var(--brand-pink);
-    }
-
-    .search-input::placeholder {
-      color: var(--text-light);
-    }
-
-    .filter-tabs-group {
-      display: flex;
-      align-items: center;
-      gap: 6px;
-      background: var(--bg-main);
-      padding: 4px;
-      border-radius: var(--radius-sm);
-      border: 1px solid var(--border-light);
-    }
-
-    .filter-tab-btn {
-      padding: 6px 14px;
-      background: transparent;
-      border: none;
-      border-radius: 4px;
-      font-family: var(--font-body);
-      font-size: 12.5px;
-      font-weight: 600;
-      color: var(--text-secondary);
-      cursor: pointer;
-      transition: all 0.15s ease;
-    }
-
-    .filter-tab-btn:hover {
-      color: var(--text-primary);
-    }
-
-    .filter-tab-btn.active {
-      background: #ffffff;
-      color: var(--text-primary);
-      font-weight: 700;
-      box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
-    }
-
-    .quick-actions-group {
-      display: flex;
-      align-items: center;
-      gap: 10px;
-    }
-
-    .btn-copy-all {
-      display: inline-flex;
-      align-items: center;
-      gap: 8px;
-      padding: 9px 16px;
-      background: var(--text-primary);
-      color: #ffffff;
-      border: none;
-      border-radius: var(--radius-sm);
-      font-size: 12.5px;
-      font-weight: 600;
-      cursor: pointer;
-      transition: background-color 0.2s ease;
-    }
-
-    .btn-copy-all:hover {
-      background: #1e293b;
-    }
-
-    /* ==========================================================================
-       MAIN CONTENT: TASKS SECTIONS
+       MAIN CONTENT: CLEAN TASK DIRECTORY
        ========================================================================== */
     .portal-main-content {
       flex: 1;
-      padding-bottom: 60px;
+      padding: 44px 0 60px;
     }
 
     .level-block {
-      margin-bottom: 48px;
-    }
-
-    .level-block.hidden {
-      display: none;
+      margin-bottom: 44px;
     }
 
     .level-header-bar {
       display: flex;
       align-items: center;
       justify-content: space-between;
-      margin-bottom: 20px;
-      padding-bottom: 12px;
+      margin-bottom: 18px;
+      padding-bottom: 10px;
       border-bottom: 1px solid var(--border-light);
     }
 
     .level-title-wrap {
       display: flex;
       align-items: center;
-      gap: 12px;
+      gap: 10px;
     }
 
     .level-pill-badge {
       font-family: var(--font-heading);
-      font-size: 12px;
+      font-size: 11.5px;
       font-weight: 800;
       text-transform: uppercase;
       letter-spacing: 0.8px;
-      padding: 4px 12px;
+      padding: 3px 10px;
       border-radius: var(--radius-sm);
       color: #ffffff;
     }
@@ -507,7 +282,7 @@
 
     .level-name {
       font-family: var(--font-heading);
-      font-size: 20px;
+      font-size: 18.5px;
       font-weight: 700;
       color: var(--text-primary);
     }
@@ -518,7 +293,7 @@
       color: var(--text-muted);
       background: var(--bg-surface);
       border: 1px solid var(--border-light);
-      padding: 3px 10px;
+      padding: 2px 10px;
       border-radius: var(--radius-pill);
     }
 
@@ -526,110 +301,70 @@
     .tasks-grid {
       display: grid;
       grid-template-columns: repeat(2, 1fr);
-      gap: 24px;
+      gap: 20px;
     }
 
-    /* Task Card */
+    /* Clean Minimalist Task Card */
     .task-card {
       background: var(--bg-surface);
       border: 1px solid var(--border-light);
       border-radius: var(--radius-lg);
-      padding: 28px;
+      padding: 24px;
       display: flex;
       flex-direction: column;
       justify-content: space-between;
-      transition: border-color 0.2s ease, transform 0.2s ease;
-      position: relative;
+      transition: border-color 0.2s ease;
     }
 
     .task-card:hover {
       border-color: var(--border-medium);
     }
 
-    .task-card.hidden {
-      display: none !important;
-    }
-
     .task-top-meta {
       display: flex;
       align-items: center;
       justify-content: space-between;
-      margin-bottom: 14px;
+      margin-bottom: 12px;
     }
 
     .task-id-badge {
       font-family: var(--font-heading);
-      font-size: 12px;
+      font-size: 11.5px;
       font-weight: 700;
       color: var(--text-muted);
       text-transform: uppercase;
-      letter-spacing: 0.8px;
+      letter-spacing: 0.6px;
       background: var(--bg-subtle);
       border: 1px solid var(--border-light);
-      padding: 3px 10px;
+      padding: 3px 9px;
       border-radius: var(--radius-sm);
     }
 
     .task-status-complete {
-      display: inline-flex;
-      align-items: center;
-      gap: 5px;
-      font-size: 11.5px;
+      font-size: 11px;
       font-weight: 700;
       color: var(--success-text);
       background: var(--success-bg);
       border: 1px solid var(--success-border);
       padding: 2px 8px;
       border-radius: var(--radius-pill);
+      letter-spacing: 0.3px;
     }
 
     .task-title {
       font-family: var(--font-heading);
-      font-size: 20px;
+      font-size: 18.5px;
       font-weight: 700;
       color: var(--text-primary);
       line-height: 1.3;
-      margin-bottom: 10px;
-      display: flex;
-      align-items: center;
-      gap: 10px;
-    }
-
-    .task-title-icon {
-      font-size: 20px;
-      line-height: 1;
+      margin-bottom: 8px;
     }
 
     .task-description {
       font-size: 13.5px;
       color: var(--text-secondary);
-      line-height: 1.6;
-      margin-bottom: 18px;
-    }
-
-    /* Key Deliverables Bullet Chips */
-    .task-highlights {
-      list-style: none;
-      margin-bottom: 20px;
-      display: flex;
-      flex-direction: column;
-      gap: 7px;
-    }
-
-    .highlight-item {
-      display: flex;
-      align-items: flex-start;
-      gap: 8px;
-      font-size: 12.5px;
-      color: var(--text-secondary);
-      line-height: 1.4;
-    }
-
-    .highlight-icon {
-      color: var(--success-green);
-      font-size: 13px;
-      flex-shrink: 0;
-      margin-top: 1px;
+      line-height: 1.55;
+      margin-bottom: 16px;
     }
 
     /* Tech Stack Pills */
@@ -637,12 +372,12 @@
       display: flex;
       flex-wrap: wrap;
       gap: 6px;
-      margin-bottom: 24px;
+      margin-bottom: 20px;
     }
 
     .tech-pill {
       font-size: 11.5px;
-      font-weight: 600;
+      font-weight: 500;
       color: var(--text-secondary);
       background-color: var(--bg-main);
       border: 1px solid var(--border-light);
@@ -655,7 +390,7 @@
       display: flex;
       align-items: center;
       gap: 8px;
-      padding-top: 20px;
+      padding-top: 16px;
       border-top: 1px solid var(--border-light);
     }
 
@@ -664,11 +399,11 @@
       display: inline-flex;
       align-items: center;
       justify-content: center;
-      gap: 8px;
-      padding: 11px 18px;
+      gap: 7px;
+      padding: 9.5px 16px;
       background: var(--text-primary);
       color: #ffffff;
-      font-size: 13.5px;
+      font-size: 13px;
       font-weight: 600;
       text-decoration: none;
       border-radius: var(--radius-sm);
@@ -681,20 +416,12 @@
       background: #1e293b;
     }
 
-    .btn-launch-demo.featured {
-      background: var(--brand-gradient);
-    }
-
-    .btn-launch-demo.featured:hover {
-      opacity: 0.95;
-    }
-
     .btn-icon-action {
       display: inline-flex;
       align-items: center;
       justify-content: center;
       gap: 6px;
-      padding: 10px 14px;
+      padding: 9px 13px;
       background: var(--bg-surface);
       border: 1px solid var(--border-medium);
       border-radius: var(--radius-sm);
@@ -713,35 +440,34 @@
       color: var(--text-primary);
     }
 
-    /* Copied Toast Feedback */
+    /* Tooltip Feedback */
     .copy-tooltip {
       position: absolute;
-      bottom: calc(100% + 8px);
+      bottom: calc(100% + 7px);
       left: 50%;
       transform: translateX(-50%);
       background: #0f172a;
       color: #ffffff;
       font-size: 11px;
       font-weight: 600;
-      padding: 4px 8px;
+      padding: 3px 7px;
       border-radius: 4px;
       white-space: nowrap;
       pointer-events: none;
       opacity: 0;
-      transition: opacity 0.2s ease, transform 0.2s ease;
+      transition: opacity 0.2s ease;
       z-index: 10;
     }
 
     .copy-tooltip.show {
       opacity: 1;
-      transform: translateX(-50%) translateY(-2px);
     }
 
     /* ==========================================================================
        SUBMISSION CHEATSHEET SECTION
        ========================================================================== */
     .submission-sheet-section {
-      margin-top: 24px;
+      margin-top: 36px;
       background: var(--bg-surface);
       border: 1px solid var(--border-light);
       border-radius: var(--radius-lg);
@@ -749,7 +475,7 @@
     }
 
     .sheet-header {
-      padding: 20px 24px;
+      padding: 18px 24px;
       background: var(--bg-surface);
       border-bottom: 1px solid var(--border-light);
       display: flex;
@@ -761,15 +487,34 @@
 
     .sheet-title-group h3 {
       font-family: var(--font-heading);
-      font-size: 18px;
+      font-size: 17px;
       font-weight: 700;
       color: var(--text-primary);
     }
 
     .sheet-title-group p {
-      font-size: 13px;
+      font-size: 12.5px;
       color: var(--text-muted);
       margin-top: 2px;
+    }
+
+    .btn-copy-table {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      padding: 8px 14px;
+      background: var(--text-primary);
+      color: #ffffff;
+      border: none;
+      border-radius: var(--radius-sm);
+      font-size: 12px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: background-color 0.2s ease;
+    }
+
+    .btn-copy-table:hover {
+      background: #1e293b;
     }
 
     .sheet-table-wrap {
@@ -789,13 +534,13 @@
       font-weight: 600;
       padding: 12px 20px;
       border-bottom: 1px solid var(--border-light);
-      font-size: 12px;
+      font-size: 11.5px;
       text-transform: uppercase;
       letter-spacing: 0.5px;
     }
 
     .sheet-table td {
-      padding: 14px 20px;
+      padding: 13px 20px;
       border-bottom: 1px solid var(--border-light);
       color: var(--text-primary);
       vertical-align: middle;
@@ -841,7 +586,6 @@
       gap: 5px;
       white-space: nowrap;
       transition: all 0.15s ease;
-      position: relative;
     }
 
     .sheet-copy-btn:hover {
@@ -856,8 +600,8 @@
     .portal-footer {
       background: #ffffff;
       border-top: 1px solid var(--border-light);
-      padding: 36px 0;
-      font-size: 13.5px;
+      padding: 32px 0;
+      font-size: 13px;
       color: var(--text-muted);
     }
 
@@ -866,7 +610,7 @@
       flex-direction: column;
       align-items: center;
       justify-content: center;
-      gap: 16px;
+      gap: 14px;
       text-align: center;
     }
 
@@ -884,29 +628,27 @@
     }
 
     .footer-links a:hover {
-      color: var(--brand-pink);
+      color: var(--blue-accent);
     }
 
-    /* ==========================================================================
-       GLOBAL TOAST NOTIFICATION
-       ========================================================================== */
+    /* Toast Notification */
     .toast-notification {
       position: fixed;
       bottom: 24px;
       right: 24px;
       background: #0f172a;
       color: #ffffff;
-      padding: 12px 20px;
+      padding: 11px 18px;
       border-radius: var(--radius-md);
-      font-size: 13.5px;
+      font-size: 13px;
       font-weight: 500;
       display: flex;
       align-items: center;
-      gap: 10px;
+      gap: 8px;
       box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.2);
       transform: translateY(100px);
       opacity: 0;
-      transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+      transition: all 0.25s cubic-bezier(0.16, 1, 0.3, 1);
       z-index: 2000;
     }
 
@@ -915,14 +657,7 @@
       opacity: 1;
     }
 
-    .toast-icon {
-      color: var(--success-green);
-      font-size: 16px;
-    }
-
-    /* ==========================================================================
-       RESPONSIVE BREAKPOINTS
-       ========================================================================== */
+    /* Responsive */
     @media (max-width: 992px) {
       .metrics-grid {
         grid-template-columns: repeat(2, 1fr);
@@ -930,19 +665,6 @@
 
       .tasks-grid {
         grid-template-columns: 1fr;
-      }
-
-      .toolbar-wrapper {
-        flex-direction: column;
-        align-items: stretch;
-      }
-
-      .search-box-container {
-        width: 100%;
-      }
-
-      .filter-tabs-group {
-        overflow-x: auto;
       }
     }
 
@@ -953,10 +675,6 @@
         justify-content: space-between;
         align-items: center;
         padding: 12px 0;
-      }
-
-      .header-actions {
-        width: auto;
       }
 
       .candidate-meta-bar {
@@ -996,7 +714,7 @@
 <body>
 
   <!-- ==========================================================================
-       HEADER
+       HEADER (Strictly Logo + GitHub Button)
        ========================================================================== -->
   <header class="portal-header">
     <div class="container header-inner">
@@ -1006,7 +724,7 @@
 
       <div class="header-actions">
         <a href="https://github.com/achuthmanne/cognifyz-intern" target="_blank" rel="noopener noreferrer" class="github-link-btn">
-          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
             <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path>
           </svg>
           <span>GitHub</span>
@@ -1036,7 +754,7 @@
         <span class="meta-sep">•</span>
         <span class="meta-item">Organization: <strong>Cognifyz Technologies</strong></span>
         <span class="meta-sep">•</span>
-        <span class="meta-item">Evaluation Status: <strong>100% Ready</strong></span>
+        <span class="meta-item">Status: <strong>Complete</strong></span>
       </div>
 
       <!-- Quick Metrics Grid -->
@@ -1051,54 +769,11 @@
         </div>
         <div class="metric-card">
           <div class="metric-number">100%</div>
-          <div class="metric-label">Fully Responsive</div>
+          <div class="metric-label">Responsive Design</div>
         </div>
         <div class="metric-card">
           <div class="metric-number">Pure</div>
           <div class="metric-label">Clean Code Standard</div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ==========================================================================
-       TOOLBAR (SEARCH & LEVEL FILTER)
-       ========================================================================== -->
-  <section class="portal-toolbar-section">
-    <div class="container">
-      <div class="toolbar-wrapper">
-        <!-- Live Instant Search -->
-        <div class="search-box-container">
-          <svg class="search-icon-svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-            <circle cx="11" cy="11" r="8"></circle>
-            <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
-          </svg>
-          <input 
-            type="text" 
-            id="taskSearchInput" 
-            class="search-input" 
-            placeholder="Search tasks by keyword (e.g., slider, modal, bootstrap, form)..."
-            autocomplete="off"
-          >
-        </div>
-
-        <!-- Level Filter Tabs -->
-        <div class="filter-tabs-group">
-          <button class="filter-tab-btn active" data-filter="all">All Tasks (6)</button>
-          <button class="filter-tab-btn" data-filter="level-1">Level 1 (2)</button>
-          <button class="filter-tab-btn" data-filter="level-2">Level 2 (2)</button>
-          <button class="filter-tab-btn" data-filter="level-3">Level 3 (2)</button>
-        </div>
-
-        <!-- Copy All Quick Action -->
-        <div class="quick-actions-group">
-          <button class="btn-copy-all" id="btnCopyAllLinks" title="Copy all 6 task links for submission form">
-            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-              <rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect>
-              <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
-            </svg>
-            <span>Copy All Links</span>
-          </button>
         </div>
       </div>
     </div>
@@ -1111,7 +786,7 @@
     <div class="container">
 
       <!-- ================= LEVEL 1 ================= -->
-      <section class="level-block" id="level-1-section" data-level="level-1">
+      <section class="level-block" id="level-1-section">
         <div class="level-header-bar">
           <div class="level-title-wrap">
             <span class="level-pill-badge l1">Level 1</span>
@@ -1121,50 +796,35 @@
         </div>
 
         <div class="tasks-grid">
-          <!-- Task 1.1 -->
-          <div class="task-card" data-keywords="html css webpage responsive navbar banner form email validation basic flexbox">
+          <!-- Level 1 - Task 1 -->
+          <div class="task-card">
             <div class="task-card-body">
               <div class="task-top-meta">
                 <span class="task-id-badge">Level 1 • Task 1</span>
-                <span class="task-status-complete">✓ Complete</span>
+                <span class="task-status-complete">Complete</span>
               </div>
-              <h3 class="task-title">
-                <span class="task-title-icon">🌐</span>
-                <span>Webpage Design & Contact Form</span>
-              </h3>
+              <h3 class="task-title">Webpage Design & Form</h3>
               <p class="task-description">
-                Modern responsive single-page layout featuring a full-width sticky navigation bar, branded hero header with Cognifyz logo, an introductory content section, and a validated email form with instant dynamic feedback.
+                Responsive single-page webpage featuring a sticky navigation bar, branded hero banner, introductory section, and validated email form.
               </p>
-              
-              <ul class="task-highlights">
-                <li class="highlight-item">
-                  <span class="highlight-icon">✓</span>
-                  <span>Full-width flexbox navbar with hover transitions</span>
-                </li>
-                <li class="highlight-item">
-                  <span class="highlight-icon">✓</span>
-                  <span>Responsive banner image with clear Cognifyz branding</span>
-                </li>
-                <li class="highlight-item">
-                  <span class="highlight-icon">✓</span>
-                  <span>Single-input email form with client-side regex validation</span>
-                </li>
-              </ul>
-
               <div class="task-tech-tags">
                 <span class="tech-pill">HTML5</span>
                 <span class="tech-pill">CSS3 Flexbox</span>
                 <span class="tech-pill">Form Validation</span>
-                <span class="tech-pill">Vanilla JS</span>
               </div>
             </div>
 
             <div class="task-card-footer">
               <a href="Level 1/Task 1/" class="btn-launch-demo" target="_blank">
-                <span>🚀 Launch Live Demo</span>
+                <span>Launch Live Demo</span>
+                <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                  <polyline points="15 3 21 3 21 9"></polyline>
+                  <line x1="10" y1="14" x2="21" y2="3"></line>
+                </svg>
               </a>
               <button class="btn-icon-action copy-link-btn" data-url="https://achuthmanne.github.io/cognifyz-intern/Level%201/Task%201/" title="Copy live link">
-                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
                   <rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect>
                   <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
                 </svg>
@@ -1177,50 +837,35 @@
             </div>
           </div>
 
-          <!-- Task 1.2 -->
-          <div class="task-card" data-keywords="javascript interactivity slider carousel button color cycle greeting 24h alert calculator math dom events">
+          <!-- Level 1 - Task 2 -->
+          <div class="task-card">
             <div class="task-card-body">
               <div class="task-top-meta">
                 <span class="task-id-badge">Level 1 • Task 2</span>
-                <span class="task-status-complete">✓ Complete</span>
+                <span class="task-status-complete">Complete</span>
               </div>
-              <h3 class="task-title">
-                <span class="task-title-icon">⚡</span>
-                <span>JavaScript Interactivity & Widgets</span>
-              </h3>
+              <h3 class="task-title">JavaScript Interactivity</h3>
               <p class="task-description">
-                Interactive modular interface featuring a horizontal card slider with dynamic dot indicators, a 3-color cyclic button, an automatic 24-hour time-based greeting alert, and a clean addition calculator.
+                Interactive card slider with dot indicators, 3-color cyclic button, 24-hour time greeting alert, and addition calculator.
               </p>
-              
-              <ul class="task-highlights">
-                <li class="highlight-item">
-                  <span class="highlight-icon">✓</span>
-                  <span>Cyclic 3-state color-toggling interactive button</span>
-                </li>
-                <li class="highlight-item">
-                  <span class="highlight-icon">✓</span>
-                  <span>Real-time greeting logic based on user's current clock time</span>
-                </li>
-                <li class="highlight-item">
-                  <span class="highlight-icon">✓</span>
-                  <span>Instant two-operand calculator with input sanitation</span>
-                </li>
-              </ul>
-
               <div class="task-tech-tags">
                 <span class="tech-pill">Vanilla JS</span>
                 <span class="tech-pill">DOM Events</span>
-                <span class="tech-pill">Card Slider</span>
-                <span class="tech-pill">Mathematical Logic</span>
+                <span class="tech-pill">Slider Widget</span>
               </div>
             </div>
 
             <div class="task-card-footer">
               <a href="Level 1/Task 2/" class="btn-launch-demo" target="_blank">
-                <span>🚀 Launch Live Demo</span>
+                <span>Launch Live Demo</span>
+                <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                  <polyline points="15 3 21 3 21 9"></polyline>
+                  <line x1="10" y1="14" x2="21" y2="3"></line>
+                </svg>
               </a>
               <button class="btn-icon-action copy-link-btn" data-url="https://achuthmanne.github.io/cognifyz-intern/Level%201/Task%202/" title="Copy live link">
-                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
                   <rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect>
                   <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
                 </svg>
@@ -1236,7 +881,7 @@
       </section>
 
       <!-- ================= LEVEL 2 ================= -->
-      <section class="level-block" id="level-2-section" data-level="level-2">
+      <section class="level-block" id="level-2-section">
         <div class="level-header-bar">
           <div class="level-title-wrap">
             <span class="level-pill-badge l2">Level 2</span>
@@ -1246,50 +891,35 @@
         </div>
 
         <div class="tasks-grid">
-          <!-- Task 2.1 -->
-          <div class="task-card" data-keywords="frameworks bulma bootstrap 5 grid card landscape team switcher pills responsive component">
+          <!-- Level 2 - Task 1 -->
+          <div class="task-card">
             <div class="task-card-body">
               <div class="task-top-meta">
                 <span class="task-id-badge">Level 2 • Task 1</span>
-                <span class="task-status-complete">✓ Complete</span>
+                <span class="task-status-complete">Complete</span>
               </div>
-              <h3 class="task-title">
-                <span class="task-title-icon">🎨</span>
-                <span>Frameworks: Bulma & Bootstrap 5</span>
-              </h3>
+              <h3 class="task-title">Bulma & Bootstrap Frameworks</h3>
               <p class="task-description">
-                Interactive framework comparison interface toggling seamlessly between a Bulma CSS landscape member profile card and a Bootstrap 5 4-column responsive team gallery grid.
+                Interactive framework switcher toggling between Bulma CSS landscape member card and Bootstrap 5 4-column responsive grid.
               </p>
-              
-              <ul class="task-highlights">
-                <li class="highlight-item">
-                  <span class="highlight-icon">✓</span>
-                  <span>Bulma CSS clean landscape card with social pills & tags</span>
-                </li>
-                <li class="highlight-item">
-                  <span class="highlight-icon">✓</span>
-                  <span>Bootstrap 5 12-column system (1 col mobile, 4 col desktop)</span>
-                </li>
-                <li class="highlight-item">
-                  <span class="highlight-icon">✓</span>
-                  <span>Pure CSS/JS tab switcher with zero layout jump</span>
-                </li>
-              </ul>
-
               <div class="task-tech-tags">
                 <span class="tech-pill">Bulma CSS</span>
                 <span class="tech-pill">Bootstrap 5</span>
-                <span class="tech-pill">Responsive Grid</span>
-                <span class="tech-pill">Pill Switcher</span>
+                <span class="tech-pill">Grid System</span>
               </div>
             </div>
 
             <div class="task-card-footer">
               <a href="Level 2/Task 1/" class="btn-launch-demo" target="_blank">
-                <span>🚀 Launch Live Demo</span>
+                <span>Launch Live Demo</span>
+                <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                  <polyline points="15 3 21 3 21 9"></polyline>
+                  <line x1="10" y1="14" x2="21" y2="3"></line>
+                </svg>
               </a>
               <button class="btn-icon-action copy-link-btn" data-url="https://achuthmanne.github.io/cognifyz-intern/Level%202/Task%201/" title="Copy live link">
-                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
                   <rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect>
                   <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
                 </svg>
@@ -1302,50 +932,35 @@
             </div>
           </div>
 
-          <!-- Task 2.2 -->
-          <div class="task-card" data-keywords="responsive media queries hamburger menu drawer navigation mobile-first pure css top banner switching">
+          <!-- Level 2 - Task 2 -->
+          <div class="task-card">
             <div class="task-card-body">
               <div class="task-top-meta">
                 <span class="task-id-badge">Level 2 • Task 2</span>
-                <span class="task-status-complete">✓ Complete</span>
+                <span class="task-status-complete">Complete</span>
               </div>
-              <h3 class="task-title">
-                <span class="task-title-icon">📱</span>
-                <span>Responsive Design & Mobile Drawer</span>
-              </h3>
+              <h3 class="task-title">Responsive Design & Mobile Drawer</h3>
               <p class="task-description">
-                Production-grade media query implementation featuring an automatically adapting top announcement banner, floating header, 3-bar hamburger drawer menu, and mobile-first typography.
+                CSS media query layout featuring auto-switching announcement banner, floating header, and animated hamburger drawer menu.
               </p>
-              
-              <ul class="task-highlights">
-                <li class="highlight-item">
-                  <span class="highlight-icon">✓</span>
-                  <span>Pure CSS media queries across desktop, tablet, and mobile</span>
-                </li>
-                <li class="highlight-item">
-                  <span class="highlight-icon">✓</span>
-                  <span>Smooth animated hamburger icon transforming into an 'X'</span>
-                </li>
-                <li class="highlight-item">
-                  <span class="highlight-icon">✓</span>
-                  <span>Dynamic top alert banner auto-switching text by viewport width</span>
-                </li>
-              </ul>
-
               <div class="task-tech-tags">
                 <span class="tech-pill">Media Queries</span>
                 <span class="tech-pill">Mobile Navigation</span>
                 <span class="tech-pill">Drawer Menu</span>
-                <span class="tech-pill">Responsive CSS</span>
               </div>
             </div>
 
             <div class="task-card-footer">
               <a href="Level 2/Task 2/" class="btn-launch-demo" target="_blank">
-                <span>🚀 Launch Live Demo</span>
+                <span>Launch Live Demo</span>
+                <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                  <polyline points="15 3 21 3 21 9"></polyline>
+                  <line x1="10" y1="14" x2="21" y2="3"></line>
+                </svg>
               </a>
               <button class="btn-icon-action copy-link-btn" data-url="https://achuthmanne.github.io/cognifyz-intern/Level%202/Task%202/" title="Copy live link">
-                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
                   <rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect>
                   <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
                 </svg>
@@ -1361,60 +976,45 @@
       </section>
 
       <!-- ================= LEVEL 3 ================= -->
-      <section class="level-block" id="level-3-section" data-level="level-3">
+      <section class="level-block" id="level-3-section">
         <div class="level-header-bar">
           <div class="level-title-wrap">
             <span class="level-pill-badge l3">Level 3</span>
-            <h2 class="level-name">Advanced Interactive Engineering & Enterprise Portal</h2>
+            <h2 class="level-name">Advanced Interactive Engineering & Landing Page</h2>
           </div>
           <span class="level-count-badge">2 Tasks</span>
         </div>
 
         <div class="tasks-grid">
-          <!-- Task 3.1 -->
-          <div class="task-card" data-keywords="image gallery lightbox slideshow carousel auto-play pause indicators thumbnails manipulation">
+          <!-- Level 3 - Task 1 -->
+          <div class="task-card">
             <div class="task-card-body">
               <div class="task-top-meta">
                 <span class="task-id-badge">Level 3 • Task 1</span>
-                <span class="task-status-complete">✓ Complete</span>
+                <span class="task-status-complete">Complete</span>
               </div>
-              <h3 class="task-title">
-                <span class="task-title-icon">🖼️</span>
-                <span>Lightbox Gallery & Auto Slideshow</span>
-              </h3>
+              <h3 class="task-title">Image Gallery & Auto Slideshow</h3>
               <p class="task-description">
-                Interactive dual-mode image showcase toggling between a click-to-enlarge Lightbox gallery with keyboard navigation and an automated 3-second slideshow with play/pause and dot controls.
+                Dual-mode image viewer toggling between click-to-enlarge modal lightbox and automated 3-second carousel slideshow.
               </p>
-              
-              <ul class="task-highlights">
-                <li class="highlight-item">
-                  <span class="highlight-icon">✓</span>
-                  <span>Full-screen lightbox modal with ESC key and backdrop close</span>
-                </li>
-                <li class="highlight-item">
-                  <span class="highlight-icon">✓</span>
-                  <span>Automated 3-second slideshow with play/pause state indicator</span>
-                </li>
-                <li class="highlight-item">
-                  <span class="highlight-icon">✓</span>
-                  <span>Interactive thumbnail navigation dots & smooth slide transitions</span>
-                </li>
-              </ul>
-
               <div class="task-tech-tags">
                 <span class="tech-pill">Lightbox Modal</span>
                 <span class="tech-pill">Auto Carousel</span>
-                <span class="tech-pill">Play/Pause Control</span>
                 <span class="tech-pill">Vanilla JS</span>
               </div>
             </div>
 
             <div class="task-card-footer">
               <a href="Level 3/Task 1/" class="btn-launch-demo" target="_blank">
-                <span>🚀 Launch Live Demo</span>
+                <span>Launch Live Demo</span>
+                <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                  <polyline points="15 3 21 3 21 9"></polyline>
+                  <line x1="10" y1="14" x2="21" y2="3"></line>
+                </svg>
               </a>
               <button class="btn-icon-action copy-link-btn" data-url="https://achuthmanne.github.io/cognifyz-intern/Level%203/Task%201/" title="Copy live link">
-                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
                   <rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect>
                   <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
                 </svg>
@@ -1427,50 +1027,35 @@
             </div>
           </div>
 
-          <!-- Task 3.2 -->
-          <div class="task-card" data-keywords="enterprise landing page cognifyz internship live search modal apply now form slides 11 12 flat design showcase flagship">
+          <!-- Level 3 - Task 2 -->
+          <div class="task-card">
             <div class="task-card-body">
               <div class="task-top-meta">
                 <span class="task-id-badge">Level 3 • Task 2</span>
-                <span class="task-status-complete">⭐ Flagship Deliverable</span>
+                <span class="task-status-complete">Flagship</span>
               </div>
-              <h3 class="task-title">
-                <span class="task-title-icon">🚀</span>
-                <span>Web Developer Internship Landing Page</span>
-              </h3>
+              <h3 class="task-title">Web Developer Internship Landing Page</h3>
               <p class="task-description">
-                Comprehensive enterprise landing page faithfully reproducing Slides 11 & 12: Hero section with ribbon badge, 4 benefit cards, 6 skills grid, cursive CTA, footer, live search modal, and complete Apply Now application modal.
+                Enterprise landing page with hero banner, 4 benefit cards, 6 skills grid, cursive CTA, live search modal, and application form modal.
               </p>
-              
-              <ul class="task-highlights">
-                <li class="highlight-item">
-                  <span class="highlight-icon">✓</span>
-                  <span>Live Search Modal with blinking caret & dynamic topic pills</span>
-                </li>
-                <li class="highlight-item">
-                  <span class="highlight-icon">✓</span>
-                  <span>Live Apply Now Form with validation & instant success screen</span>
-                </li>
-                <li class="highlight-item">
-                  <span class="highlight-icon">✓</span>
-                  <span>Strictly Flat Design adhering to Cognifyz signature gradient theme</span>
-                </li>
-              </ul>
-
               <div class="task-tech-tags">
-                <span class="tech-pill">Enterprise Portal</span>
+                <span class="tech-pill">Landing Page</span>
                 <span class="tech-pill">Live Search Modal</span>
                 <span class="tech-pill">Apply Now Form</span>
-                <span class="tech-pill">Strictly Flat</span>
               </div>
             </div>
 
             <div class="task-card-footer">
-              <a href="Level 3/Task 2/" class="btn-launch-demo featured" target="_blank">
-                <span>⭐ Launch Flagship Page</span>
+              <a href="Level 3/Task 2/" class="btn-launch-demo" target="_blank">
+                <span>Launch Live Demo</span>
+                <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                  <polyline points="15 3 21 3 21 9"></polyline>
+                  <line x1="10" y1="14" x2="21" y2="3"></line>
+                </svg>
               </a>
               <button class="btn-icon-action copy-link-btn" data-url="https://achuthmanne.github.io/cognifyz-intern/Level%203/Task%202/" title="Copy live link">
-                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
                   <rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect>
                   <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
                 </svg>
@@ -1492,8 +1077,8 @@
             <h3>Cognifyz Internship Submission Cheatsheet</h3>
             <p>Direct copy-pasteable URLs for your internship task submission form or spreadsheet.</p>
           </div>
-          <button class="btn-copy-all" id="btnCopyTableLinks">
-            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <button class="btn-copy-table" id="btnCopyTableLinks">
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
               <rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect>
               <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
             </svg>
@@ -1513,7 +1098,7 @@
             </thead>
             <tbody>
               <tr>
-                <td class="sheet-task-id">🌟 Master Hub</td>
+                <td class="sheet-task-id">Master Hub</td>
                 <td>Central Project Directory</td>
                 <td><a href="https://achuthmanne.github.io/cognifyz-intern/" target="_blank" class="sheet-link-url">https://achuthmanne.github.io/cognifyz-intern/</a></td>
                 <td style="text-align: right;">
@@ -1578,7 +1163,7 @@
 
   <!-- ==========================================================================
        FOOTER
-       ========================================================================== */ -->
+       ========================================================================== -->
   <footer class="portal-footer">
     <div class="container footer-inner">
       <p>&copy; 2026 Cognifyz Technologies Web Development Internship. All deliverables engineered by <strong>Achuth Manne</strong>.</p>
@@ -1594,84 +1179,26 @@
 
   <!-- Toast Notification Container -->
   <div id="toastNotification" class="toast-notification">
-    <span class="toast-icon">✓</span>
     <span id="toastMessage">Link copied to clipboard!</span>
   </div>
 
   <!-- ==========================================================================
-       INTERACTIVE SCRIPTS (Instant Search, Filter Tabs, Clipboard Copy)
+       INTERACTIVE SCRIPTS (Clipboard Copy & Toast)
        ========================================================================== -->
   <script>
     document.addEventListener('DOMContentLoaded', () => {
-      const searchInput = document.getElementById('taskSearchInput');
-      const filterTabs = document.querySelectorAll('.filter-tab-btn');
-      const levelBlocks = document.querySelectorAll('.level-block');
-      const taskCards = document.querySelectorAll('.task-card');
       const toast = document.getElementById('toastNotification');
       const toastMsg = document.getElementById('toastMessage');
 
-      let currentFilter = 'all';
-
-      // Show toast helper
       function showToast(message) {
         toastMsg.textContent = message;
         toast.classList.add('active');
         setTimeout(() => {
           toast.classList.remove('active');
-        }, 2500);
+        }, 2200);
       }
 
-      // Filter and Search Handler
-      function applyFilters() {
-        const query = searchInput.value.toLowerCase().trim();
-
-        levelBlocks.forEach(block => {
-          const blockLevel = block.getAttribute('data-level');
-          const matchesLevel = (currentFilter === 'all' || currentFilter === blockLevel);
-
-          if (!matchesLevel) {
-            block.classList.add('hidden');
-            return;
-          }
-
-          let visibleCardsInBlock = 0;
-          const cardsInBlock = block.querySelectorAll('.task-card');
-
-          cardsInBlock.forEach(card => {
-            const keywords = (card.getAttribute('data-keywords') || '').toLowerCase();
-            const textContent = card.innerText.toLowerCase();
-            const matchesQuery = !query || keywords.includes(query) || textContent.includes(query);
-
-            if (matchesQuery) {
-              card.classList.remove('hidden');
-              visibleCardsInBlock++;
-            } else {
-              card.classList.add('hidden');
-            }
-          });
-
-          if (visibleCardsInBlock > 0) {
-            block.classList.remove('hidden');
-          } else {
-            block.classList.add('hidden');
-          }
-        });
-      }
-
-      // Filter Tab Click
-      filterTabs.forEach(btn => {
-        btn.addEventListener('click', () => {
-          filterTabs.forEach(b => b.classList.remove('active'));
-          btn.classList.add('active');
-          currentFilter = btn.getAttribute('data-filter');
-          applyFilters();
-        });
-      });
-
-      // Search Input
-      searchInput.addEventListener('input', applyFilters);
-
-      // Copy Link Buttons on Cards
+      // Copy Link on Cards
       document.querySelectorAll('.copy-link-btn').forEach(btn => {
         btn.addEventListener('click', (e) => {
           e.preventDefault();
@@ -1680,14 +1207,14 @@
             const tooltip = btn.querySelector('.copy-tooltip');
             if (tooltip) {
               tooltip.classList.add('show');
-              setTimeout(() => tooltip.classList.remove('show'), 1500);
+              setTimeout(() => tooltip.classList.remove('show'), 1400);
             }
-            showToast('Task URL copied to clipboard!');
+            showToast('Task URL copied!');
           });
         });
       });
 
-      // Copy Buttons on Table
+      // Copy Link in Table
       document.querySelectorAll('.sheet-copy-btn').forEach(btn => {
         btn.addEventListener('click', () => {
           const url = btn.getAttribute('data-url');
@@ -1702,13 +1229,13 @@
               btn.style.backgroundColor = '';
               btn.style.color = '';
               btn.style.borderColor = '';
-            }, 1500);
-            showToast('URL copied to clipboard!');
+            }, 1400);
+            showToast('URL copied!');
           });
         });
       });
 
-      // Copy All Links Action
+      // Copy Full Table Action
       const allUrlsText = `Cognifyz Technologies Web Development Internship - Deliverables:
 Master Hub: https://achuthmanne.github.io/cognifyz-intern/
 Level 1 - Task 1: https://achuthmanne.github.io/cognifyz-intern/Level%201/Task%201/
@@ -1717,15 +1244,6 @@ Level 2 - Task 1: https://achuthmanne.github.io/cognifyz-intern/Level%202/Task%2
 Level 2 - Task 2: https://achuthmanne.github.io/cognifyz-intern/Level%202/Task%202/
 Level 3 - Task 1: https://achuthmanne.github.io/cognifyz-intern/Level%203/Task%201/
 Level 3 - Task 2: https://achuthmanne.github.io/cognifyz-intern/Level%203/Task%202/`;
-
-      const btnCopyAll = document.getElementById('btnCopyAllLinks');
-      if (btnCopyAll) {
-        btnCopyAll.addEventListener('click', () => {
-          navigator.clipboard.writeText(allUrlsText).then(() => {
-            showToast('All 6 task links copied to clipboard!');
-          });
-        });
-      }
 
       const btnCopyTable = document.getElementById('btnCopyTableLinks');
       if (btnCopyTable) {
