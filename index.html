@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
   <title>Cognifyz Technologies - Web Development Internship Portfolio | Achuth Manne</title>
   
   <!-- Favicon -->
@@ -57,7 +57,7 @@
       --radius-pill: 9999px;
     }
 
-    /* Reset */
+    /* Reset & Viewport Fixes */
     *, *::before, *::after {
       margin: 0;
       padding: 0;
@@ -66,6 +66,8 @@
 
     html {
       scroll-behavior: smooth;
+      width: 100%;
+      overflow-x: hidden;
     }
 
     body {
@@ -74,6 +76,9 @@
       color: var(--text-primary);
       line-height: 1.6;
       min-height: 100vh;
+      width: 100%;
+      max-width: 100vw;
+      overflow-x: hidden;
       display: flex;
       flex-direction: column;
       -webkit-font-smoothing: antialiased;
@@ -85,66 +90,40 @@
       max-width: 1200px;
       margin: 0 auto;
       padding: 0 24px;
+      box-sizing: border-box;
     }
 
     /* ==========================================================================
        HERO SHOWCASE SECTION
        ========================================================================== */
     .portal-hero {
-      padding: 48px 0 36px;
+      padding: 52px 0 40px;
       background: #ffffff;
       border-bottom: 1px solid var(--border-light);
       text-align: center;
+      width: 100%;
     }
 
     .hero-brand-top {
       display: flex;
       justify-content: center;
-      margin-bottom: 20px;
+      margin-bottom: 22px;
     }
 
     .hero-brand-logo {
       height: 44px;
       width: auto;
+      max-width: 220px;
       object-fit: contain;
       display: block;
     }
 
-    .hero-actions-row {
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      margin-bottom: 22px;
-    }
-
-    .hero-github-btn {
-      display: inline-flex;
-      align-items: center;
-      gap: 9px;
-      padding: 10px 22px;
-      background-color: #0f172a;
-      color: #ffffff;
-      border: 1px solid #0f172a;
-      border-radius: var(--radius-sm);
-      font-family: var(--font-body);
-      font-size: 13.5px;
-      font-weight: 600;
-      text-decoration: none;
-      transition: all 0.2s ease;
-    }
-
-    .hero-github-btn:hover {
-      background-color: #1e293b;
-      border-color: #1e293b;
-      color: #ffffff;
-    }
-
     .hero-title {
       font-family: var(--font-heading);
-      font-size: clamp(34px, 4.2vw, 48px);
+      font-size: clamp(32px, 4.2vw, 48px);
       font-weight: 800;
       color: var(--text-primary);
-      line-height: 1.18;
+      line-height: 1.2;
       letter-spacing: -0.03em;
       margin-bottom: 12px;
     }
@@ -165,6 +144,38 @@
       max-width: 720px;
       margin: 0 auto 24px;
       line-height: 1.6;
+    }
+
+    /* GitHub Action Button */
+    .hero-actions-row {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 24px;
+    }
+
+    .hero-github-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      padding: 10px 24px;
+      background-color: #0f172a;
+      color: #ffffff;
+      border: 1px solid #0f172a;
+      border-radius: var(--radius-sm);
+      font-family: var(--font-body);
+      font-size: 13.5px;
+      font-weight: 600;
+      text-decoration: none;
+      transition: all 0.2s ease;
+      cursor: pointer;
+    }
+
+    .hero-github-btn:hover {
+      background-color: #1e293b;
+      border-color: #1e293b;
+      color: #ffffff;
+      transform: translateY(-1px);
     }
 
     /* Candidate Metadata Bar */
@@ -219,11 +230,12 @@
       font-weight: 800;
       color: var(--text-primary);
       line-height: 1;
+      letter-spacing: -0.02em;
       margin-bottom: 6px;
     }
 
     .metric-label {
-      font-size: 12px;
+      font-size: 11.5px;
       font-weight: 600;
       color: var(--text-muted);
       text-transform: uppercase;
@@ -231,15 +243,17 @@
     }
 
     /* ==========================================================================
-       MAIN CONTENT: CLEAN TASK DIRECTORY
+       MAIN CONTENT: TASK CARDS DIRECTORY
        ========================================================================== */
     .portal-main-content {
       flex: 1;
       padding: 44px 0 60px;
+      width: 100%;
     }
 
     .level-block {
       margin-bottom: 44px;
+      width: 100%;
     }
 
     .level-header-bar {
@@ -276,6 +290,7 @@
       font-family: var(--font-heading);
       font-size: 18.5px;
       font-weight: 700;
+      letter-spacing: -0.01em;
       color: var(--text-primary);
     }
 
@@ -294,6 +309,7 @@
       display: grid;
       grid-template-columns: repeat(2, 1fr);
       gap: 20px;
+      width: 100%;
     }
 
     /* Clean Minimalist Task Card */
@@ -305,7 +321,9 @@
       display: flex;
       flex-direction: column;
       justify-content: space-between;
+      box-sizing: border-box;
       transition: border-color 0.2s ease;
+      width: 100%;
     }
 
     .task-card:hover {
@@ -347,6 +365,7 @@
       font-family: var(--font-heading);
       font-size: 18.5px;
       font-weight: 700;
+      letter-spacing: -0.01em;
       color: var(--text-primary);
       line-height: 1.3;
       margin-bottom: 8px;
@@ -384,6 +403,7 @@
       gap: 8px;
       padding-top: 16px;
       border-top: 1px solid var(--border-light);
+      width: 100%;
     }
 
     .btn-launch-demo {
@@ -406,6 +426,12 @@
 
     .btn-launch-demo:hover {
       background: #1e293b;
+    }
+
+    .task-card-secondary-actions {
+      display: flex;
+      align-items: center;
+      gap: 8px;
     }
 
     .btn-icon-action {
@@ -464,6 +490,8 @@
       border: 1px solid var(--border-light);
       border-radius: var(--radius-lg);
       overflow: hidden;
+      width: 100%;
+      box-sizing: border-box;
     }
 
     .sheet-header {
@@ -510,7 +538,9 @@
     }
 
     .sheet-table-wrap {
+      width: 100%;
       overflow-x: auto;
+      -webkit-overflow-scrolling: touch;
     }
 
     .sheet-table {
@@ -529,6 +559,7 @@
       font-size: 11.5px;
       text-transform: uppercase;
       letter-spacing: 0.5px;
+      white-space: nowrap;
     }
 
     .sheet-table td {
@@ -595,6 +626,7 @@
       padding: 32px 0;
       font-size: 13px;
       color: var(--text-muted);
+      width: 100%;
     }
 
     .footer-inner {
@@ -604,11 +636,13 @@
       justify-content: center;
       gap: 14px;
       text-align: center;
+      width: 100%;
     }
 
     .footer-links {
       display: flex;
       align-items: center;
+      justify-content: center;
       gap: 16px;
     }
 
@@ -649,229 +683,323 @@
       opacity: 1;
     }
 
-    /* Responsive */
-    @media (max-width: 992px) {
-      .metrics-grid {
-        grid-template-columns: repeat(2, 1fr);
-      }
-
-      .tasks-grid {
-        grid-template-columns: 1fr;
-      }
-    }
-
     /* ==========================================================================
-       RESPONSIVE BREAKPOINTS (Mobile-First Perfection)
+       RESPONSIVE BREAKPOINTS (Mobile-First 100% Polish)
        ========================================================================== */
-    @media (max-width: 992px) {
+    @media (max-width: 900px) {
       .container {
-        padding: 0 20px;
+        padding: 0 18px;
       }
+
       .metrics-grid {
         grid-template-columns: repeat(2, 1fr);
         gap: 12px;
       }
+
       .tasks-grid {
         grid-template-columns: 1fr;
-        gap: 18px;
+        gap: 16px;
       }
     }
 
     @media (max-width: 640px) {
       .container {
-        padding: 0 16px;
+        padding: 0 14px;
       }
 
       .portal-hero {
-        padding: 36px 0 28px;
+        padding: 32px 0 24px;
+      }
+
+      .hero-brand-top {
+        margin-bottom: 16px;
       }
 
       .hero-brand-logo {
         height: 38px;
-        margin-bottom: 16px;
+        max-width: 180px;
       }
 
       .hero-title {
-        font-size: 29px;
+        font-size: 27px;
         letter-spacing: -0.02em;
         line-height: 1.22;
-        margin-bottom: 10px;
+        margin-bottom: 8px;
       }
 
       .hero-subtitle {
-        font-size: 14px;
+        font-size: 13.5px;
         line-height: 1.55;
-        margin-bottom: 18px;
+        margin-bottom: 16px;
         padding: 0 4px;
       }
 
       .hero-actions-row {
         width: 100%;
-        margin-bottom: 18px;
+        margin-bottom: 16px;
       }
 
       .hero-github-btn {
         width: 100%;
         max-width: 320px;
         justify-content: center;
-        padding: 11px 18px;
+        padding: 10px 16px;
+        font-size: 13px;
       }
 
+      /* Candidate Metadata Card on Mobile */
       .candidate-meta-bar {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 8px;
         width: 100%;
+        max-width: 380px;
+        margin: 0 auto 20px;
+        padding: 12px;
         border-radius: var(--radius-md);
-        flex-direction: column;
-        gap: 5px;
-        text-align: center;
-        padding: 12px 14px;
-        margin-bottom: 24px;
-        font-size: 12px;
+        background: var(--bg-surface);
+        border: 1px solid var(--border-light);
+        text-align: left;
+        font-size: 11px;
       }
 
-      .meta-sep {
+      .candidate-meta-bar .meta-sep {
         display: none;
+      }
+
+      .candidate-meta-bar .meta-item {
+        display: flex;
+        flex-direction: column;
+        gap: 2px;
+      }
+
+      .candidate-meta-bar .meta-item strong {
+        color: var(--text-primary);
+        font-size: 11.5px;
       }
 
       .metrics-grid {
         grid-template-columns: 1fr 1fr;
         gap: 8px;
+        width: 100%;
       }
 
       .metric-card {
-        padding: 14px 10px;
+        padding: 12px 8px;
+        border-radius: var(--radius-sm);
       }
 
       .metric-number {
-        font-size: 24px;
+        font-size: 22px;
       }
 
       .metric-label {
-        font-size: 11px;
-        letter-spacing: 0.4px;
+        font-size: 10.5px;
+        letter-spacing: 0.3px;
       }
 
       .portal-main-content {
-        padding: 32px 0 44px;
+        padding: 28px 0 36px;
       }
 
       .level-block {
-        margin-bottom: 34px;
+        margin-bottom: 30px;
       }
 
       .level-header-bar {
-        margin-bottom: 14px;
+        margin-bottom: 12px;
         padding-bottom: 8px;
       }
 
       .level-name {
-        font-size: 16.5px;
+        font-size: 16px;
       }
 
       .level-pill-badge {
         font-size: 10.5px;
-        padding: 2.5px 8px;
+        padding: 2px 8px;
       }
 
+      /* Task Cards on Mobile */
       .task-card {
-        padding: 18px 16px;
+        padding: 16px;
         border-radius: var(--radius-md);
       }
 
       .task-title {
-        font-size: 17px;
+        font-size: 16.5px;
         margin-bottom: 6px;
       }
 
       .task-description {
-        font-size: 13px;
+        font-size: 12.5px;
         line-height: 1.5;
-        margin-bottom: 14px;
+        margin-bottom: 12px;
       }
 
       .task-tech-tags {
-        margin-bottom: 16px;
-        gap: 5px;
+        margin-bottom: 14px;
+        gap: 4px;
       }
 
       .tech-pill {
-        font-size: 11px;
-        padding: 2.5px 7px;
+        font-size: 10.5px;
+        padding: 2px 7px;
       }
 
-      /* Thumb-Friendly Card Actions on Mobile */
+      /* Thumb-Friendly Card Actions on Mobile: Demo Full Width, Copy & Code 50/50 */
       .task-card-footer {
-        flex-wrap: wrap;
+        display: flex;
+        flex-direction: column;
         gap: 8px;
-        padding-top: 14px;
+        padding-top: 12px;
+        width: 100%;
       }
 
       .btn-launch-demo {
         width: 100%;
-        order: 1;
-        padding: 11px 16px;
+        padding: 10.5px 14px;
         font-size: 13px;
+        justify-content: center;
       }
 
-      .btn-icon-action.copy-link-btn {
+      .task-card-secondary-actions {
+        display: flex;
+        gap: 8px;
+        width: 100%;
+      }
+
+      .task-card-secondary-actions .btn-icon-action {
         flex: 1;
-        order: 2;
-        padding: 9.5px 10px;
+        padding: 8.5px 10px;
         font-size: 12px;
+        justify-content: center;
       }
 
-      .btn-icon-action[title="View Source Code"] {
-        flex: 1;
-        order: 3;
-        padding: 9.5px 10px;
-        font-size: 12px;
-      }
-
-      /* Submission Table Mobile Touch Scroll */
+      /* Mobile Transformation for Submission Cheatsheet (No Horizontal Scroll Overflow) */
       .submission-sheet-section {
         margin-top: 24px;
         border-radius: var(--radius-md);
       }
 
       .sheet-header {
-        padding: 14px 16px;
+        padding: 14px;
         flex-direction: column;
         align-items: stretch;
-        gap: 12px;
+        gap: 10px;
       }
 
       .sheet-title-group h3 {
-        font-size: 15.5px;
+        font-size: 15px;
       }
 
       .sheet-title-group p {
-        font-size: 12px;
+        font-size: 11.5px;
       }
 
       .btn-copy-table {
         width: 100%;
         justify-content: center;
-        padding: 9.5px 14px;
+        padding: 9px 12px;
         font-size: 12px;
       }
 
-      .sheet-table th, 
+      /* Convert Table Rows into Mobile Cards */
+      .sheet-table thead {
+        display: none;
+      }
+
+      .sheet-table, 
+      .sheet-table tbody, 
+      .sheet-table tr, 
       .sheet-table td {
-        padding: 10px 14px;
+        display: block;
+        width: 100%;
+        box-sizing: border-box;
+      }
+
+      .sheet-table tr {
+        background: #ffffff;
+        border-bottom: 1px solid var(--border-light);
+        padding: 12px 14px;
+      }
+
+      .sheet-table tr:last-child {
+        border-bottom: none;
+      }
+
+      .sheet-table td {
+        padding: 2px 0;
+        border: none;
+      }
+
+      .sheet-table td.sheet-task-id {
+        font-size: 13px;
+        font-weight: 800;
+        color: var(--text-primary);
+        margin-bottom: 2px;
+      }
+
+      .sheet-table td:nth-child(2) {
+        font-size: 12px;
+        color: var(--text-muted);
+        margin-bottom: 6px;
+      }
+
+      .sheet-table td:nth-child(3) {
+        display: none; /* Hide the long raw URL string on phone screens */
+      }
+
+      .sheet-table td:nth-child(4) {
+        padding-top: 6px;
+        display: flex;
+      }
+
+      .sheet-copy-btn {
+        width: 100%;
+        justify-content: center;
+        padding: 8px 12px;
         font-size: 12px;
       }
 
+      /* Mobile Clean Footer */
       .portal-footer {
-        padding: 24px 0;
+        padding: 24px 14px;
       }
 
       .footer-inner {
-        gap: 10px;
+        gap: 12px;
+      }
+
+      .footer-inner p {
+        font-size: 11.5px;
+        line-height: 1.55;
+        max-width: 300px;
+        margin: 0 auto;
       }
 
       .footer-links {
+        display: flex;
         flex-wrap: wrap;
-        gap: 10px;
-        font-size: 12px;
+        justify-content: center;
+        align-items: center;
+        gap: 8px;
+        width: 100%;
+      }
+
+      .footer-links span {
+        display: none; /* Hide separator dot on phone */
+      }
+
+      .footer-links a {
+        font-size: 11.5px;
+        padding: 5px 12px;
+        background: var(--bg-subtle);
+        border: 1px solid var(--border-light);
+        border-radius: var(--radius-pill);
+        color: var(--text-secondary);
+        text-decoration: none;
+        display: inline-block;
       }
     }
   </style>
@@ -879,7 +1007,7 @@
 <body>
 
   <!-- ==========================================================================
-       HERO SHOWCASE
+       HERO SHOWCASE SECTION
        ========================================================================== -->
   <section class="portal-hero">
     <div class="container">
@@ -911,7 +1039,7 @@
         </a>
       </div>
 
-      <!-- Candidate Metadata Pill -->
+      <!-- Candidate Metadata Card -->
       <div class="candidate-meta-bar">
         <span class="meta-item">Candidate: <strong>Achuth Manne</strong></span>
         <span class="meta-sep">•</span>
@@ -970,7 +1098,7 @@
               </div>
               <h3 class="task-title">Webpage Design & Form</h3>
               <p class="task-description">
-                Responsive single-page webpage featuring a sticky navigation bar, branded hero banner, introductory section, and validated email form.
+                Responsive single-page webpage featuring a navigation bar, branded hero banner, introductory section, and validated email form.
               </p>
               <div class="task-tech-tags">
                 <span class="tech-pill">HTML5</span>
@@ -988,17 +1116,19 @@
                   <line x1="10" y1="14" x2="21" y2="3"></line>
                 </svg>
               </a>
-              <button class="btn-icon-action copy-link-btn" data-url="https://achuthmanne.github.io/cognifyz-intern/Level%201/Task%201/" title="Copy live link">
-                <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                  <rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect>
-                  <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
-                </svg>
-                <span>Copy Link</span>
-                <span class="copy-tooltip">Copied!</span>
-              </button>
-              <a href="https://github.com/achuthmanne/cognifyz-intern/tree/main/Level%201/Task%201" target="_blank" rel="noopener noreferrer" class="btn-icon-action" title="View Source Code">
-                Code
-              </a>
+              <div class="task-card-secondary-actions">
+                <button class="btn-icon-action copy-link-btn" data-url="https://achuthmanne.github.io/cognifyz-intern/Level%201/Task%201/" title="Copy live link">
+                  <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect>
+                    <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
+                  </svg>
+                  <span>Copy Link</span>
+                  <span class="copy-tooltip">Copied!</span>
+                </button>
+                <a href="https://github.com/achuthmanne/cognifyz-intern/tree/main/Level%201/Task%201" target="_blank" rel="noopener noreferrer" class="btn-icon-action" title="View Source Code">
+                  Code
+                </a>
+              </div>
             </div>
           </div>
 
@@ -1029,17 +1159,19 @@
                   <line x1="10" y1="14" x2="21" y2="3"></line>
                 </svg>
               </a>
-              <button class="btn-icon-action copy-link-btn" data-url="https://achuthmanne.github.io/cognifyz-intern/Level%201/Task%202/" title="Copy live link">
-                <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                  <rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect>
-                  <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
-                </svg>
-                <span>Copy Link</span>
-                <span class="copy-tooltip">Copied!</span>
-              </button>
-              <a href="https://github.com/achuthmanne/cognifyz-intern/tree/main/Level%201/Task%202" target="_blank" rel="noopener noreferrer" class="btn-icon-action" title="View Source Code">
-                Code
-              </a>
+              <div class="task-card-secondary-actions">
+                <button class="btn-icon-action copy-link-btn" data-url="https://achuthmanne.github.io/cognifyz-intern/Level%201/Task%202/" title="Copy live link">
+                  <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect>
+                    <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
+                  </svg>
+                  <span>Copy Link</span>
+                  <span class="copy-tooltip">Copied!</span>
+                </button>
+                <a href="https://github.com/achuthmanne/cognifyz-intern/tree/main/Level%201/Task%202" target="_blank" rel="noopener noreferrer" class="btn-icon-action" title="View Source Code">
+                  Code
+                </a>
+              </div>
             </div>
           </div>
         </div>
@@ -1083,17 +1215,19 @@
                   <line x1="10" y1="14" x2="21" y2="3"></line>
                 </svg>
               </a>
-              <button class="btn-icon-action copy-link-btn" data-url="https://achuthmanne.github.io/cognifyz-intern/Level%202/Task%201/" title="Copy live link">
-                <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                  <rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect>
-                  <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
-                </svg>
-                <span>Copy Link</span>
-                <span class="copy-tooltip">Copied!</span>
-              </button>
-              <a href="https://github.com/achuthmanne/cognifyz-intern/tree/main/Level%202/Task%201" target="_blank" rel="noopener noreferrer" class="btn-icon-action" title="View Source Code">
-                Code
-              </a>
+              <div class="task-card-secondary-actions">
+                <button class="btn-icon-action copy-link-btn" data-url="https://achuthmanne.github.io/cognifyz-intern/Level%202/Task%201/" title="Copy live link">
+                  <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect>
+                    <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
+                  </svg>
+                  <span>Copy Link</span>
+                  <span class="copy-tooltip">Copied!</span>
+                </button>
+                <a href="https://github.com/achuthmanne/cognifyz-intern/tree/main/Level%202/Task%201" target="_blank" rel="noopener noreferrer" class="btn-icon-action" title="View Source Code">
+                  Code
+                </a>
+              </div>
             </div>
           </div>
 
@@ -1124,17 +1258,19 @@
                   <line x1="10" y1="14" x2="21" y2="3"></line>
                 </svg>
               </a>
-              <button class="btn-icon-action copy-link-btn" data-url="https://achuthmanne.github.io/cognifyz-intern/Level%202/Task%202/" title="Copy live link">
-                <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                  <rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect>
-                  <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
-                </svg>
-                <span>Copy Link</span>
-                <span class="copy-tooltip">Copied!</span>
-              </button>
-              <a href="https://github.com/achuthmanne/cognifyz-intern/tree/main/Level%202/Task%202" target="_blank" rel="noopener noreferrer" class="btn-icon-action" title="View Source Code">
-                Code
-              </a>
+              <div class="task-card-secondary-actions">
+                <button class="btn-icon-action copy-link-btn" data-url="https://achuthmanne.github.io/cognifyz-intern/Level%202/Task%202/" title="Copy live link">
+                  <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect>
+                    <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
+                  </svg>
+                  <span>Copy Link</span>
+                  <span class="copy-tooltip">Copied!</span>
+                </button>
+                <a href="https://github.com/achuthmanne/cognifyz-intern/tree/main/Level%202/Task%202" target="_blank" rel="noopener noreferrer" class="btn-icon-action" title="View Source Code">
+                  Code
+                </a>
+              </div>
             </div>
           </div>
         </div>
@@ -1178,17 +1314,19 @@
                   <line x1="10" y1="14" x2="21" y2="3"></line>
                 </svg>
               </a>
-              <button class="btn-icon-action copy-link-btn" data-url="https://achuthmanne.github.io/cognifyz-intern/Level%203/Task%201/" title="Copy live link">
-                <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                  <rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect>
-                  <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
-                </svg>
-                <span>Copy Link</span>
-                <span class="copy-tooltip">Copied!</span>
-              </button>
-              <a href="https://github.com/achuthmanne/cognifyz-intern/tree/main/Level%203/Task%201" target="_blank" rel="noopener noreferrer" class="btn-icon-action" title="View Source Code">
-                Code
-              </a>
+              <div class="task-card-secondary-actions">
+                <button class="btn-icon-action copy-link-btn" data-url="https://achuthmanne.github.io/cognifyz-intern/Level%203/Task%201/" title="Copy live link">
+                  <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect>
+                    <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
+                  </svg>
+                  <span>Copy Link</span>
+                  <span class="copy-tooltip">Copied!</span>
+                </button>
+                <a href="https://github.com/achuthmanne/cognifyz-intern/tree/main/Level%203/Task%201" target="_blank" rel="noopener noreferrer" class="btn-icon-action" title="View Source Code">
+                  Code
+                </a>
+              </div>
             </div>
           </div>
 
@@ -1219,17 +1357,19 @@
                   <line x1="10" y1="14" x2="21" y2="3"></line>
                 </svg>
               </a>
-              <button class="btn-icon-action copy-link-btn" data-url="https://achuthmanne.github.io/cognifyz-intern/Level%203/Task%202/" title="Copy live link">
-                <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                  <rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect>
-                  <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
-                </svg>
-                <span>Copy Link</span>
-                <span class="copy-tooltip">Copied!</span>
-              </button>
-              <a href="https://github.com/achuthmanne/cognifyz-intern/tree/main/Level%203/Task%202" target="_blank" rel="noopener noreferrer" class="btn-icon-action" title="View Source Code">
-                Code
-              </a>
+              <div class="task-card-secondary-actions">
+                <button class="btn-icon-action copy-link-btn" data-url="https://achuthmanne.github.io/cognifyz-intern/Level%203/Task%202/" title="Copy live link">
+                  <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect>
+                    <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
+                  </svg>
+                  <span>Copy Link</span>
+                  <span class="copy-tooltip">Copied!</span>
+                </button>
+                <a href="https://github.com/achuthmanne/cognifyz-intern/tree/main/Level%203/Task%202" target="_blank" rel="noopener noreferrer" class="btn-icon-action" title="View Source Code">
+                  Code
+                </a>
+              </div>
             </div>
           </div>
         </div>
@@ -1267,7 +1407,7 @@
                 <td>Central Project Directory</td>
                 <td><a href="https://achuthmanne.github.io/cognifyz-intern/" target="_blank" class="sheet-link-url">https://achuthmanne.github.io/cognifyz-intern/</a></td>
                 <td style="text-align: right;">
-                  <button class="sheet-copy-btn" data-url="https://achuthmanne.github.io/cognifyz-intern/">Copy</button>
+                  <button class="sheet-copy-btn" data-url="https://achuthmanne.github.io/cognifyz-intern/">Copy Link</button>
                 </td>
               </tr>
               <tr>
@@ -1275,7 +1415,7 @@
                 <td>HTML & CSS Webpage & Form</td>
                 <td><a href="https://achuthmanne.github.io/cognifyz-intern/Level%201/Task%201/" target="_blank" class="sheet-link-url">https://achuthmanne.github.io/cognifyz-intern/Level%201/Task%201/</a></td>
                 <td style="text-align: right;">
-                  <button class="sheet-copy-btn" data-url="https://achuthmanne.github.io/cognifyz-intern/Level%201/Task%201/">Copy</button>
+                  <button class="sheet-copy-btn" data-url="https://achuthmanne.github.io/cognifyz-intern/Level%201/Task%201/">Copy Link</button>
                 </td>
               </tr>
               <tr>
@@ -1283,7 +1423,7 @@
                 <td>JavaScript Interactivity & Widgets</td>
                 <td><a href="https://achuthmanne.github.io/cognifyz-intern/Level%201/Task%202/" target="_blank" class="sheet-link-url">https://achuthmanne.github.io/cognifyz-intern/Level%201/Task%202/</a></td>
                 <td style="text-align: right;">
-                  <button class="sheet-copy-btn" data-url="https://achuthmanne.github.io/cognifyz-intern/Level%201/Task%202/">Copy</button>
+                  <button class="sheet-copy-btn" data-url="https://achuthmanne.github.io/cognifyz-intern/Level%201/Task%202/">Copy Link</button>
                 </td>
               </tr>
               <tr>
@@ -1291,7 +1431,7 @@
                 <td>Bulma & Bootstrap Frameworks</td>
                 <td><a href="https://achuthmanne.github.io/cognifyz-intern/Level%202/Task%201/" target="_blank" class="sheet-link-url">https://achuthmanne.github.io/cognifyz-intern/Level%202/Task%201/</a></td>
                 <td style="text-align: right;">
-                  <button class="sheet-copy-btn" data-url="https://achuthmanne.github.io/cognifyz-intern/Level%202/Task%201/">Copy</button>
+                  <button class="sheet-copy-btn" data-url="https://achuthmanne.github.io/cognifyz-intern/Level%202/Task%201/">Copy Link</button>
                 </td>
               </tr>
               <tr>
@@ -1299,7 +1439,7 @@
                 <td>Responsive Media Queries & Drawer</td>
                 <td><a href="https://achuthmanne.github.io/cognifyz-intern/Level%202/Task%202/" target="_blank" class="sheet-link-url">https://achuthmanne.github.io/cognifyz-intern/Level%202/Task%202/</a></td>
                 <td style="text-align: right;">
-                  <button class="sheet-copy-btn" data-url="https://achuthmanne.github.io/cognifyz-intern/Level%202/Task%202/">Copy</button>
+                  <button class="sheet-copy-btn" data-url="https://achuthmanne.github.io/cognifyz-intern/Level%202/Task%202/">Copy Link</button>
                 </td>
               </tr>
               <tr>
@@ -1307,7 +1447,7 @@
                 <td>Lightbox Gallery & Auto Slideshow</td>
                 <td><a href="https://achuthmanne.github.io/cognifyz-intern/Level%203/Task%201/" target="_blank" class="sheet-link-url">https://achuthmanne.github.io/cognifyz-intern/Level%203/Task%201/</a></td>
                 <td style="text-align: right;">
-                  <button class="sheet-copy-btn" data-url="https://achuthmanne.github.io/cognifyz-intern/Level%203/Task%201/">Copy</button>
+                  <button class="sheet-copy-btn" data-url="https://achuthmanne.github.io/cognifyz-intern/Level%203/Task%201/">Copy Link</button>
                 </td>
               </tr>
               <tr>
@@ -1315,7 +1455,7 @@
                 <td>Cognifyz Landing Page (Flagship)</td>
                 <td><a href="https://achuthmanne.github.io/cognifyz-intern/Level%203/Task%202/" target="_blank" class="sheet-link-url">https://achuthmanne.github.io/cognifyz-intern/Level%203/Task%202/</a></td>
                 <td style="text-align: right;">
-                  <button class="sheet-copy-btn" data-url="https://achuthmanne.github.io/cognifyz-intern/Level%203/Task%202/">Copy</button>
+                  <button class="sheet-copy-btn" data-url="https://achuthmanne.github.io/cognifyz-intern/Level%203/Task%202/">Copy Link</button>
                 </td>
               </tr>
             </tbody>
