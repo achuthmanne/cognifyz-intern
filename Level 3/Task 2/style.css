@@ -918,6 +918,7 @@ a.contact-value:hover {
   align-items: center;
   gap: 14px;
   padding-bottom: 16px;
+  width: 100%;
 }
 
 .search-modal-icon {
@@ -930,11 +931,13 @@ a.contact-value:hover {
 /* Borderless input field with theme cursor/caret */
 .search-input-field {
   flex: 1;
+  min-width: 0;
+  width: 100%;
   border: none;
   outline: none;
   background: transparent;
   font-family: 'Poppins', sans-serif;
-  font-size: 16.5px;
+  font-size: 16px;
   color: #0f172a;
   font-weight: 500;
   padding: 4px 0;
@@ -944,7 +947,10 @@ a.contact-value:hover {
 .search-input-field::placeholder {
   color: #94a3b8;
   font-weight: 400;
-  font-size: 15px;
+  font-size: 14.5px;
+  text-overflow: ellipsis;
+  overflow: hidden;
+  white-space: nowrap;
 }
 
 /* Cross Symbol Close Button */
@@ -952,15 +958,17 @@ a.contact-value:hover {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  width: 32px;
-  height: 32px;
-  border-radius: 6px;
+  width: 34px;
+  height: 34px;
+  min-width: 34px;
+  border-radius: 8px;
   background-color: #f8fafc;
   border: 1px solid #e2e8f0;
   color: #64748b;
   cursor: pointer;
   flex-shrink: 0;
   box-shadow: none;
+  padding: 0;
   transition: border-color 0.15s ease, color 0.15s ease, background-color 0.15s ease;
 }
 
@@ -1782,11 +1790,45 @@ a.contact-value:hover {
   }
 
   .search-modal-header {
-    padding: 14px 16px 0;
+    padding: 14px 14px 0;
+  }
+
+  .search-input-row {
+    gap: 10px;
+    padding-bottom: 12px;
+  }
+
+  .search-modal-icon {
+    width: 20px;
+    height: 20px;
+  }
+
+  .search-modal-icon svg {
+    width: 20px;
+    height: 20px;
   }
 
   .search-input-field {
     font-size: 14px;
+    min-width: 0;
+    flex: 1;
+    padding: 2px 0;
+  }
+
+  .search-input-field::placeholder {
+    font-size: 13px;
+  }
+
+  .search-close-btn {
+    width: 32px;
+    height: 32px;
+    min-width: 32px;
+    border-radius: 6px;
+  }
+
+  .search-close-btn svg {
+    width: 16px;
+    height: 16px;
   }
 
   .search-modal-body {
@@ -1873,5 +1915,43 @@ a.contact-value:hover {
 
   .cta-title {
     font-size: 19px;
+  }
+
+  .search-modal-header {
+    padding: 12px 12px 0;
+  }
+
+  .search-input-row {
+    gap: 8px;
+    padding-bottom: 10px;
+  }
+
+  .search-modal-icon {
+    width: 18px;
+    height: 18px;
+  }
+
+  .search-modal-icon svg {
+    width: 18px;
+    height: 18px;
+  }
+
+  .search-input-field {
+    font-size: 13px;
+  }
+
+  .search-input-field::placeholder {
+    font-size: 12px;
+  }
+
+  .search-close-btn {
+    width: 30px;
+    height: 30px;
+    min-width: 30px;
+  }
+
+  .search-close-btn svg {
+    width: 15px;
+    height: 15px;
   }
 }

@@ -11,9 +11,25 @@ document.addEventListener('DOMContentLoaded', () => {
   const searchResultsCounter = document.getElementById('searchResultsCounter');
   const searchNoResults = document.getElementById('searchNoResults');
 
+  // Responsive Placeholder for Search Input
+  function updateSearchPlaceholder() {
+    if (!searchInput) return;
+    if (window.innerWidth <= 420) {
+      searchInput.placeholder = "Search topics, skills...";
+    } else if (window.innerWidth <= 640) {
+      searchInput.placeholder = "Search topics, skills, benefits...";
+    } else {
+      searchInput.placeholder = "Search topics, skills, benefits...";
+    }
+  }
+
+  window.addEventListener('resize', updateSearchPlaceholder);
+  updateSearchPlaceholder();
+
   // Open Search Modal
   function openSearch() {
     if (!searchOverlay) return;
+    updateSearchPlaceholder();
     searchOverlay.classList.add('active');
     searchOverlay.setAttribute('aria-hidden', 'false');
     document.body.style.overflow = 'hidden';
